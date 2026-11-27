@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-Olist (Brazilian e-commerce) ML course project. Six analysis "axes", one per team member, each a Jupyter notebook in `notebooks/` (`axe1_sarraK` customers, `axe2_hamza` prospects, `axe3_sarraM` delivery, `axe4_safwen` products, `axe5_marouen` seller risk, `axe6_tasnim` seller acquisition). Raw Olist CSVs are in `datasource/`. Results are published to a Streamlit dashboard (`app.py`) and Power BI (`powerbi.md`: design only, a .pbix can't be generated here). No git repo, no tests, no linter.
+Olist (Brazilian e-commerce) ML course project. Six analysis "axes", one per team member, each a Jupyter notebook in `notebooks/` (`axe1_sarraK` customers, `axe2_hamza` prospects, `axe3_sarraM` delivery, `axe4_safwen` products, `axe5_marouen` seller risk, `axe6_tasnim` seller acquisition). Raw Olist CSVs are in `datasource/`. Results are published to a Streamlit dashboard (`app.py`) and Power BI (`powerbi.md`: design only, a .pbix can't be generated here). Git repo: github.com/hamzaamry/olist-insights-hub (public; `results/`, `dashboard_data/`, `datasource/` and `.env` are not versioned). No tests, no linter.
 
 ## Commands
 
