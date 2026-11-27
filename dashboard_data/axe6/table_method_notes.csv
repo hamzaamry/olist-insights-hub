@@ -1,0 +1,8 @@
+note
+"Lead model: XGBoost vs logistic regression, PR-AUC gap +0.012 (std 0.030): the gap is within one cross-validation standard deviation, so there is no clear winner."
+"Leads with an 'unknown' origin convert above average; this is probably a data-capture effect, not a real acquisition channel."
+"Leads contacted in the last months had less time to sign, so their conversion rate is understated."
+A signed seller is 'at risk' when no valid sale is recorded in the 90 days after signature; sellers signed too recently are not judged.
+Seller-risk model: read the cross-validated ROC-AUC (close to 0.5 means close to chance); the test set is too small to rely on.
+"Seller profiles use the first factor axes only, which hold a small share of the variance; read the risk per profile with the number of sellers."
+The plan listed a revenue-potential regression for this axis; the notebook models seller risk instead.

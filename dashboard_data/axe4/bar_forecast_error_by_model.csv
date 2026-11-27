@@ -1,0 +1,7 @@
+model,wape_pct,gain_vs_naive_points,quarter_volume_error_pct,mae
+Ensemble (mean of models),28.73,2.67,15.87,46.33
+Random Forest,28.83,2.58,15.02,41.75
+Naive (mean of last 4 weeks),31.4,0.0,19.55,47.82
+SARIMA,33.69,-2.29,24.3,73.98
+Ridge regression,42.41,-11.01,37.82,62.21
+XGBoost,48.95,-17.55,47.06,104.74

@@ -1,0 +1,3 @@
+method,clusters,noise_pct,silhouette,late_rate_gap_points
+K-means (k = 10),10,0.0,0.189,5.38
+DBSCAN (eps = 2.59),3,4.47,0.433,2.56

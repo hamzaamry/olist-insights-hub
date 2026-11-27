@@ -1,0 +1,4 @@
+risk_level,sellers,observed_at_risk_pct,avg_risk_score
+Low,857,4.2,12.4
+Medium,296,17.6,42.2
+High,116,51.7,73.9

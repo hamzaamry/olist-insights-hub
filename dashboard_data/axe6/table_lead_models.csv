@@ -1,0 +1,5 @@
+model,pr_auc_cv,cv_std,pr_auc_train,pr_auc_test,recall_test,precision_test,f1_test
+Random Forest,0.2188,0.0371,0.2215,0.1898,0.5833,0.1918,0.2887
+XGBoost,0.2102,0.0303,0.2203,0.1978,0.7321,0.1898,0.3015
+Logistic regression (baseline),0.1986,0.0194,0.2025,0.2055,0.6786,0.1781,0.2822
+Reference: random model,0.1052,,,0.1052,,,

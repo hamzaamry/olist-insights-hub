@@ -1,0 +1,12 @@
+series,model_chosen_in_validation,wape_validation_pct,wape_test_pct,best_on_test_a_posteriori,wape_test_min_pct
+TOTAL_TOP10,Random Forest,11.0,16.4,Random Forest,16.4
+auto,Naive (mean of last 4 weeks),13.7,26.6,Ridge regression,24.4
+bed_bath_table,Ensemble (mean of models),9.3,22.2,Naive (mean of last 4 weeks),21.1
+computers_accessories,Random Forest,63.2,25.7,Ensemble (mean of models),23.7
+furniture_decor,Ridge regression,15.3,48.3,Random Forest,26.0
+garden_tools,SARIMA,20.6,69.7,XGBoost,48.3
+health_beauty,Ridge regression,16.8,18.6,Ridge regression,18.6
+housewares,Ridge regression,22.9,23.9,Naive (mean of last 4 weeks),22.2
+sports_leisure,SARIMA,15.6,18.4,Ensemble (mean of models),18.1
+telephony,Ridge regression,34.8,51.8,SARIMA,29.5
+watches_gifts,Ridge regression,28.0,20.8,Ensemble (mean of models),16.7

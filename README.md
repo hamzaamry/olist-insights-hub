@@ -7,6 +7,34 @@ Each axis is a notebook in `notebooks/`. The last cell of every notebook (the ex
 `exports_cells/`) writes its results to SQL Server tables `axeN_<name>` and to CSV files. `app.py` (Streamlit)
 and Power BI (`powerbi.md`) read them.
 
+## Quick start: the dashboard in one command
+
+You only need [Docker Desktop](https://www.docker.com/products/docker-desktop/) (Windows, macOS) or Docker Engine (Linux).
+
+```bash
+git clone https://github.com/hamzaamry/olist-insights-hub.git
+cd olist-insights-hub
+docker compose up -d
+```
+
+Wait about 3 minutes the first time (it downloads SQL Server and builds the dashboard), then open
+**<http://localhost:8501>**. You get the same dashboard as the team: SQL Server with the 134 result tables
+(loaded from `dashboard_data/`), every page and chart. No Python, no driver, no `.env` needed.
+
+| Command | What it does |
+|---|---|
+| `docker compose ps` | status: `olist-sqlserver` healthy, `olist-dashboard` up |
+| `docker compose logs seed` | shows `Loaded 134 result tables` |
+| `docker compose down` | stop (data kept) |
+| `docker compose up -d --build` | restart after pulling new code or new results |
+| `docker compose down -v` | stop and delete the database |
+
+Apple Silicon Macs: SQL Server runs emulated; in Docker Desktop turn on *Settings → General → Use Rosetta*.
+Port 8501 or 1433 already taken: set `OLIST_APP_PORT=8502` or `OLIST_SQL_PORT=1434` in a `.env` file.
+
+To change the analysis you still run the notebooks (setup below); their export cells write to the same
+database, and the dashboard shows the new numbers after "Reload data".
+
 | Axis | Notebook | Owner | Question |
 |---|---|---|---|
 | 1 | `axe1_sarraK` | Sarra Khelifi | Customer segments and repurchase |
@@ -25,13 +53,15 @@ ML/
 │                              (edit here, then re-paste into the notebook: they are not imported)
 ├── datasource/                raw Olist CSVs (not versioned, never written to)
 ├── results/axe1..axe6/        derived files from the notebooks (prepared data, figures)
-├── dashboard_data/axe1..axe6/ CSV copy of every result table = dashboard fallback (not versioned)
+├── dashboard_data/axe1..axe6/ CSV copy of every result table (versioned: it is what `docker compose up` loads)
 ├── app.py                     Streamlit dashboard: Overview + one page per axis
 ├── .streamlit/config.toml     dashboard theme (colors, font, dark sidebar)
 ├── powerbi.md                 Power BI design: queries, relationships, DAX measures, pages
 ├── OVERVIEW.md                plain-language explainer for the whole group
 ├── docs/diagrams/             Excalidraw diagrams (.excalidraw = editable source, .png = image used in OVERVIEW.md)
-├── docker-compose.yml         local SQL Server 2022 + creation of the database
+├── docker-compose.yml         SQL Server 2022 + database creation + results loading + dashboard (one command)
+├── Dockerfile                 dashboard image (requirements-dashboard.txt = its exact package versions)
+├── load_results.py            loads dashboard_data/ into SQL Server (run by `docker compose up`)
 ├── create_database.sql        database for Express / Azure SQL, export checks, optional logins
 ├── requirements.txt           direct Python dependencies (requirements.freeze.old.txt = old full freeze)
 ├── .env.example               settings template: copy to .env (never commit .env)
@@ -90,7 +120,7 @@ Adding a chart = adding a table with one of these prefixes; `app.py` finds it by
    (3 to 20 min each; run them one or two at a time, not all six at once).
 7. **Check the database**: run part 2 of `create_database.sql` (one row per table, 6 axes expected), e.g.
    `docker cp create_database.sql olist-sqlserver:/tmp/ && docker exec -it olist-sqlserver /opt/mssql-tools18/bin/sqlcmd -C -S localhost -U sa -i /tmp/create_database.sql`
-8. **Dashboard**: `streamlit run app.py`. The sidebar shows the source in use
+8. **Dashboard**: `docker compose up -d` already runs it at <http://localhost:8501>; to run it outside Docker instead: `streamlit run app.py`. The sidebar shows the source in use
    ("SQL Server database (134 tables)" or the CSV fallback) and a "Reload data" button (data is cached 10 min).
 9. **Power BI** (optional, Windows): follow `powerbi.md`.
 
@@ -100,7 +130,7 @@ Adding a chart = adding a table with one of these prefixes; `app.py` finds it by
   your tables with no `SKIPPED` line, then open the dashboard page of your axis.
 - When the export cell needs a variable you renamed: edit `exports_cells/export_axeN.py` first, then paste it
   over the notebook's last cell (header `EXPORT CELL - AXIS N`).
-- Never commit `.env`, `datasource/` or `dashboard_data/`. Never write into `datasource/`; use `results/axeN/`.
+- Never commit `.env` or `datasource/`. Do commit `dashboard_data/` after re-running your notebook: it is what everyone else's `docker compose up` shows. Never write into `datasource/`; use `results/axeN/`.
 - Run notebooks in one kernel, in order. Do not reuse a variable name from an earlier section for something else.
 - One person (the integrator) runs the SQL Server and the dashboard; the others can send their
   `dashboard_data/axeN/` folder if they cannot reach that server.

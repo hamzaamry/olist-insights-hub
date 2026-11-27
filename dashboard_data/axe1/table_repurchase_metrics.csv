@@ -1,0 +1,11 @@
+metric,value
+Customers in test set,11182.0
+Base rate (PR-AUC of a random model),0.0311
+PR-AUC,0.0472
+ROC-AUC,0.5882
+Decision threshold (chosen on validation),0.5359
+Precision at threshold,0.053
+Recall at threshold,0.2184
+F1 at threshold,0.0852
+Lift in top 10 %,1.8107
+Window (days),180.0

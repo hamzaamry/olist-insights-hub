@@ -1,0 +1,6 @@
+model,accuracy,precision,recall,f1,roc_auc,pr_auc
+Logistic regression (PCA),0.6093,0.0992,0.5909,0.1698,0.6415,0.1062
+Random Forest,0.9285,0.2597,0.0308,0.0551,0.6959,0.1537
+Gradient Boosting,0.6752,0.1204,0.6032,0.2008,0.6948,0.1475
+FINAL: Gradient Boosting (threshold 0.11),0.8327,0.159,0.3436,0.2174,0.6949,0.15
+Reference: always predict on time,0.9324,,0.0,0.0,0.5,0.0676

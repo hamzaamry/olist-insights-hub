@@ -1,0 +1,7 @@
+step,orders
+Raw orders,99441
+Status = delivered,96478
+Delivery date present,96470
+Consistent dates,96470
+Approval date present,96456
+After removing rows with missing values,95956

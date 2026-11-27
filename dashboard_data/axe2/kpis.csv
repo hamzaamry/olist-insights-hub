@@ -1,0 +1,13 @@
+kpi,value,unit
+Customers in the data,96096.0,customers
+Prospects (whole period),93222.0,customers
+Prospects on the cutoff date,42813.0,prospects
+Converted after the cutoff,609.0,prospects
+Conversion rate (baseline for any model),1.4225,%
+Last order delivered,90.5146,%
+Prospect model PR-AUC (cross-validation),0.0157,score
+Prospect model PR-AUC (test),0.0151,score
+PR-AUC of a random model (conversion rate),0.0142,score
+Prospect model ROC-AUC (test),0.488,score
+Conversions in the top 10 % of scores,9.0164,%
+PCA: variance on 2 axes,40.8829,%

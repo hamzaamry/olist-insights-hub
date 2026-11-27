@@ -1,0 +1,17 @@
+feature,importance
+avg_delivery_days,0.2115
+pct_late,0.1885
+avg_delay_days,0.1145
+nb_orders,0.0909
+active_days,0.0798
+avg_freight,0.0739
+avg_price,0.0591
+nb_products,0.0539
+total_revenue,0.0538
+pct_canceled,0.0453
+state_SP,0.0086
+state_RJ,0.0059
+state_MG,0.0045
+state_OTHER,0.0044
+state_PR,0.0044
+state_SC,0.001

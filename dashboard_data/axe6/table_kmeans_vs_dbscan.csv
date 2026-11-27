@@ -1,0 +1,3 @@
+method,parameters,clusters,noise_pct,smallest_cluster,silhouette,valid
+K-Means,k = 6,6,0.0,20,0.261,True
+DBSCAN,"eps = 1.462, min_samples = 10",1,9.3,764,,False

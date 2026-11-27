@@ -1,0 +1,5 @@
+cluster,avg_review,late_orders_pct,bad_reviews_pct
+Cluster 0,4.08,7.0,15.0
+Cluster 1,2.66,68.0,51.0
+Cluster 2,4.13,1.0,15.0
+Cluster 3,1.65,0.0,82.0

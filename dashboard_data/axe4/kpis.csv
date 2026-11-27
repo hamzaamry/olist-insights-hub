@@ -1,0 +1,17 @@
+kpi,value,unit
+Products sold,32216.0,products
+Product categories,74.0,categories
+Weeks of sales history,86.0,weeks
+Best average WAPE over the series (test),28.73,%
+Naive forecast average WAPE (reference),31.4,%
+Gain of the best model over naive,2.67,points
+"Average test WAPE, model chosen in validation",31.1273,%
+"Total of top 10: test WAPE, model chosen in validation",16.4,%
+PCA axes kept,7.0,axes
+PCA variance kept,87.7974,%
+Product clusters (K-Means),7.0,clusters
+K-Means silhouette (sample),0.156,score
+Association rules with lift > 1,4.0,rules
+Next-category hit rate: popularity (reference),31.3,%
+Next-category hit rate: same category,44.7,%
+Next-category hit rate: similar products,41.6,%

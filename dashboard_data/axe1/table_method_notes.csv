@@ -1,0 +1,4 @@
+note
+Clusters are built on the continuous variables only; the repeat and multi-item rates describe them afterwards.
+The segment model predicts the K-Means label from the same variables: its accuracy is not a performance result.
+"The repurchase model is evaluated on a random stratified split; compare PR-AUC with the base rate, not with accuracy."

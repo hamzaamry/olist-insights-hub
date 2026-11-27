@@ -1,0 +1,11 @@
+cluster,late_rate_pct,avg_delivery_days,orders
+Cluster 0,7.47,14.03,6910
+Cluster 1,5.82,9.23,27654
+Cluster 2,8.33,14.11,2414
+Cluster 3,7.69,13.15,8169
+Cluster 4,7.45,12.7,3464
+Cluster 5,7.2,16.45,13286
+Cluster 6,9.41,16.09,2199
+Cluster 7,6.23,12.54,1702
+Cluster 8,4.03,10.9,2383
+Cluster 9,7.14,14.45,8583

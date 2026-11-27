@@ -1,0 +1,5 @@
+strategy,hit_rate_pct
+Same category (trivial rule),44.7
+Similar products (PCA + cluster),41.6
+Popularity (reference),31.3
+Association rules,31.3

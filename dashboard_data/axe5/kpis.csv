@@ -1,0 +1,13 @@
+kpi,value,unit
+Sellers,3095.0,sellers
+Median orders per seller,6.0,orders
+Average review score,4.0864,/ 5
+Seller clusters (K-Means),4.0,clusters
+K-Means silhouette,0.2688,score
+K-Means / CAH agreement (ARI),0.2683,score
+Sellers scored (enough reviewed items),1269.0,sellers
+Sellers at risk among those scored,11.6627,%
+Risk model ROC-AUC (5-fold cross-validation),0.8234,score
+Cross-validation standard deviation,0.0244,score
+ROC-AUC of a random model,0.5,score
+Sellers with a high risk score,116.0,sellers

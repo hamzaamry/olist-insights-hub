@@ -1,0 +1,16 @@
+feature,importance
+same_state,0.2339
+distance_km,0.129
+estimated_days,0.1078
+seller_deadline_days,0.0927
+approval_delay_h,0.0531
+total_freight,0.0409
+density_g_cm3,0.0392
+freight_per_kg,0.0361
+freight_ratio,0.035
+total_volume_cm3,0.0324
+max_dim_cm,0.0282
+purchase_hour,0.0271
+total_value,0.0237
+total_weight_g,0.0227
+total_price,0.0197

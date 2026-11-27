@@ -1,0 +1,6 @@
+model,mae_days,rmse_days
+Gradient Boosting,4.861,8.523
+Random Forest,4.897,8.527
+Linear regression (PCA),5.068,8.702
+Train mean (naive baseline),6.315,9.877
+Olist estimate (promised date),12.752,15.263

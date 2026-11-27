@@ -1,0 +1,12 @@
+objective,indicator,value
+DS1,Meilleur modèle (WAPE moyen),Ensemble — 28.7 %
+DS1,Gain vs naïf (points de WAPE),2.7
+DS1,Erreur volume trimestre (meilleur modèle),15.9 %
+DS1,WAPE test moyen — modèle choisi en validation,31.1 %
+ACP,Axes retenus / variance conservée,7 / 87.8%
+DS2,Clusters (k) / silhouette,7 / 0.156
+DS2,Règles d'association avec lift > 1,4
+DS2,Taux de succès — popularité (référence),31.3 %
+DS2,Taux de succès — même catégorie,44.7 %
+DS2,Taux de succès — produits similaires,41.6 %
+DS2,Taux de succès — règles d'association,31.3 %

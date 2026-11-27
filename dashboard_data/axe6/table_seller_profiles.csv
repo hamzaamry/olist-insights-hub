@@ -1,0 +1,7 @@
+cluster,sellers,at_risk_pct,business_type,lead_type,segment,channel,dominant_disc_profile,median_days_to_signature,profile_name
+0,20,86.7,unknown (50%),online_medium (45%),handcrafted (60%),recherche (65%),cat,21.0,handcrafted / online_medium / cat
+4,130,62.2,manufacturer (91%),industry (53%),home_decor (36%),recherche (64%),cat,13.0,manufacturer / industry / cat
+5,120,59.2,reseller (69%),online_beginner (42%),health_beauty (15%),recherche (39%),cat,17.5,reseller / online_beginner / cat
+3,135,57.5,reseller (78%),online_medium (37%),health_beauty (13%),recherche (58%),eagle,7.0,reseller / online_medium / eagle
+1,144,57.0,reseller (83%),online_medium (52%),car_accessories (12%),recherche (59%),wolf,72.5,reseller / online_medium / wolf
+2,293,49.2,reseller (90%),online_medium (49%),car_accessories (15%),recherche (55%),cat,12.0,reseller / online_medium / cat

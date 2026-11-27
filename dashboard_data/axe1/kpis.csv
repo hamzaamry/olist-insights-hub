@@ -1,0 +1,12 @@
+kpi,value,unit
+Customers (delivered orders),93357.0,customers
+Repeat customers,3.0003,%
+Average total spend,165.1988,R$
+Median recency,219.0,days
+PCA: variance on 2 axes,70.701,%
+K-Means clusters,4.0,clusters
+K-Means silhouette (sample),0.2505,score
+Repurchase within window: base rate,3.1121,%
+Repurchase model PR-AUC (test),0.0472,score
+Repurchase model ROC-AUC (test),0.5882,score
+Repurchase lift in top 10 %,1.8107,x

@@ -1,0 +1,6 @@
+model,pr_auc,roc_auc
+Logistic regression (PCA),0.1062,0.6415
+Random Forest,0.1537,0.6959
+Gradient Boosting,0.1475,0.6948
+FINAL: Gradient Boosting (threshold 0.11),0.15,0.6949
+Reference: always predict on time,0.0676,0.5

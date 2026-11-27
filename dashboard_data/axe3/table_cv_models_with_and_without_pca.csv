@@ -1,0 +1,7 @@
+model,data,pr_auc_cv,std,roc_auc_cv
+Logistic regression,Without PCA (44 col.),0.1417,0.0022,0.6809
+Random Forest,Without PCA (44 col.),0.1499,0.0006,0.6803
+Gradient Boosting,Without PCA (44 col.),0.1475,0.0041,0.6834
+Logistic regression,With PCA (38 col.),0.1197,0.0017,0.6549
+Random Forest,With PCA (38 col.),0.1169,0.0084,0.6316
+Gradient Boosting,With PCA (38 col.),0.1132,0.0051,0.6365

@@ -1,0 +1,4 @@
+model,pr_auc_cv,pr_auc
+Logistic regression,0.0152,0.0142
+Gradient boosting,0.0157,0.0151
+Reference: random model,0.0142,0.0142

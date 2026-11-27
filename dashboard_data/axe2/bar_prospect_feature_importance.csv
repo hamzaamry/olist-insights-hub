@@ -1,0 +1,13 @@
+feature,importance
+customer_state_RN,0.0
+customer_state_AM,0.0
+livree,0.0
+order_status_approved,0.0
+order_status_invoiced,0.0
+order_status_created,0.0
+customer_state_BA,0.0
+order_status_shipped,0.0
+customer_state_MS,1e-05
+retard,1e-05
+recence,0.00113
+delai_approbation,0.0012

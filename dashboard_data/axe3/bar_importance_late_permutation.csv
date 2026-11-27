@@ -1,0 +1,16 @@
+feature,pr_auc_drop
+estimated_days,0.05763
+same_state,0.02798
+seller_deadline_days,0.02479
+distance_km,0.02079
+approval_delay_h,0.00998
+sell_region_Sudeste,0.00607
+total_freight,0.00361
+total_volume_cm3,0.00291
+max_dim_cm,0.00179
+cust_region_Nordeste,0.00176
+freight_per_kg,0.00124
+n_items,0.00114
+macro_category_health_beauty,0.00106
+total_weight_g,0.00101
+purchase_dow,0.00064

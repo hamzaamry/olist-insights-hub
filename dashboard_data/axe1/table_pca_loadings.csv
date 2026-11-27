@@ -1,0 +1,5 @@
+variable,pc1,pc2,pc3
+recence,0.008,0.98,-0.195
+montant_total,0.645,-0.046,-0.118
+frais_port_moy,0.583,-0.1,-0.548
+echeances_moy,0.494,0.163,0.805

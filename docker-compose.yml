@@ -1,14 +1,17 @@
-# SQL Server for the Olist dashboard (local development).
+# Olist Insights Hub: SQL Server + the dashboard, one command.
 #
-#   docker compose up -d        start (first start takes about a minute)
+#   docker compose up -d        start everything, then open http://localhost:8501
+#                               (first start: about 3 minutes, it downloads SQL Server and builds the dashboard)
 #   docker compose ps           "healthy" means the server accepts connections
 #   docker compose logs db-init shows whether the database was created
 #   docker compose down         stop, the data is kept
 #   docker compose down -v      stop and delete the data
 #
-# The password is read from the .env file next to this file (OLIST_SQL_PASSWORD).
+# Password: OLIST_SQL_PASSWORD from the .env file next to this file, or a local default when there is
+# no .env. The database port is only reachable from this machine unless OLIST_SQL_BIND=0.0.0.0.
 # SQL Server requires at least 8 characters with upper case, lower case and digits.
 # Avoid the characters $ " ' and spaces in it: they are misread by .env files.
+x-sql-password: &sql_password "${OLIST_SQL_PASSWORD:-OlistLocal2026x}"
 
 services:
   sqlserver:
@@ -18,9 +21,9 @@ services:
     environment:
       ACCEPT_EULA: "Y"
       MSSQL_PID: "Developer"              # free edition for development and teaching
-      MSSQL_SA_PASSWORD: "${OLIST_SQL_PASSWORD:?Set OLIST_SQL_PASSWORD in the .env file}"
+      MSSQL_SA_PASSWORD: *sql_password
     ports:
-      - "${OLIST_SQL_PORT:-1433}:1433"
+      - "${OLIST_SQL_BIND:-127.0.0.1}:${OLIST_SQL_PORT:-1433}:1433"
     volumes:
       - olist_sqlserver_data:/var/opt/mssql
     healthcheck:
@@ -39,7 +42,7 @@ services:
       sqlserver:
         condition: service_healthy
     environment:
-      SA_PASSWORD: "${OLIST_SQL_PASSWORD:?Set OLIST_SQL_PASSWORD in the .env file}"
+      SA_PASSWORD: *sql_password
       DB_NAME: "${OLIST_SQL_DATABASE:-olist_dashboard}"
     entrypoint: ["/bin/bash", "-c"]
     command:
@@ -48,6 +51,39 @@ services:
         -Q "IF DB_ID('$$DB_NAME') IS NULL CREATE DATABASE [$$DB_NAME];"
         && echo "Database $$DB_NAME is ready."
     restart: "no"
+
+  # Loads the published results (dashboard_data/) into the database, then exits.
+  seed:
+    build: .
+    depends_on:
+      db-init:
+        condition: service_completed_successfully
+    environment: &app_env
+      OLIST_SQL_SERVER: sqlserver
+      OLIST_SQL_PORT: "1433"
+      OLIST_SQL_DATABASE: "${OLIST_SQL_DATABASE:-olist_dashboard}"
+      OLIST_SQL_USER: sa
+      OLIST_SQL_PASSWORD: *sql_password
+      OLIST_SQL_DRIVER: pymssql
+      OLIST_DB_URL: ""
+      OLIST_CSV_DIR: /app/dashboard_data
+    volumes:
+      - ./dashboard_data:/app/dashboard_data:ro     # results re-exported by your notebooks are picked up on the next start
+    command: ["python", "load_results.py"]
+    restart: "no"
+
+  dashboard:
+    build: .
+    container_name: olist-dashboard
+    depends_on:
+      seed:
+        condition: service_completed_successfully
+    environment: *app_env
+    volumes:
+      - ./dashboard_data:/app/dashboard_data:ro
+    ports:
+      - "${OLIST_APP_PORT:-8501}:8501"
+    restart: unless-stopped
 
 volumes:
   olist_sqlserver_data:

@@ -1,0 +1,25 @@
+table,problem,action,rows_affected
+mql,origin manquant,fusion avec la modalité 'unknown',60
+mql,landing_page_id : 495 modalités dont 431 avec moins de 20 leads,regroupement en 'lp_rare' + frequency encoding,1484
+closed_deals,business_segment manquant,modalité 'unknown',1
+closed_deals,lead_type manquant,modalité 'unknown',6
+closed_deals,business_type manquant,modalité 'unknown',10
+closed_deals,average_stock manquant,modalité 'unknown',776
+closed_deals,faute de frappe 'jewerly',remplacé par 'jewelry',8
+closed_deals,lead_behaviour_profile multi-valué,décomposition en indicateurs disc_*,16
+closed_deals,lead_behaviour_profile manquant,modalité 'unknown',177
+closed_deals,has_company / has_gtin / average_stock / catalog_size > 90 % manquants,"3 états yes/no/unknown, ordinal et indicateurs de manquant (pas d'imputation)",756
+closed_deals,declared_monthly_revenue = 0 (valeur manquante déguisée),0 remplacé par NaN + indicateur revenue_declared,797
+closed_deals,declared_monthly_revenue aberrant (jusqu'à 50 M R$),"winsorisation au P95 (460,000) + log1p",3
+closed_deals,won_date antérieure à first_contact_date,days_to_close ramené à 0,1
+sellers,"seller_city bruitée (suffixe d'État, e-mail, CEP saisi à la place de la ville)","normalisation (accents, casse, suffixes) + imputation depuis le CEP",7
+sellers,seller_city : orthographes multiples,"minuscules, sans accents, suffixes retirés",32
+orders,mois tronqués (sept.-oct. 2018 quasi vides),commandes après 2018-08-31 exclues,21
+orders,incohérences de dates,drapeau date_incoherente (lignes conservées : cela n'affecte pas le CA),31
+orders,commandes annulées / indisponibles,exclues du calcul du CA (is_valid_sale = 0),1214
+order_items,prix atypiques (jusqu'à 6 735 R$),"conservés et signalés (price_outlier) : produits chers réels, pas des erreurs",1471
+order_reviews,plusieurs avis pour une même commande,conservation de l'avis le plus récent,551
+dso2,vendeurs avec moins de 90 jours d'observation (censure),"eligible_target = 0, à exclure de l'entraînement",175
+dso2,profil détaillé collecté seulement depuis juillet 2018 (0 vendeur éligible concerné),colonnes exclues des features du DSO 2 et de l'ACP (dérive de collecte),86
+dso2,dimension élevée après encodage (43 colonnes),AFDM : réduction à 29 composantes principales (80 % de variance),842
+dso2,choix de la méthode de clustering,"K-Means retenu (k = 6, silhouette 0.261)",842

@@ -1,0 +1,16 @@
+kpi,value,unit
+Marketing leads,8000.0,leads
+Signed sellers,842.0,sellers
+Lead conversion rate,10.525,%
+Median days from first contact to signature,14.0,days
+Lead model PR-AUC (cross-validation),0.2102,score
+Lead model: logistic regression PR-AUC (cross-validation),0.1986,score
+PR-AUC of a random model (conversion rate),0.1052,score
+Lead model PR-AUC (test),0.1978,score
+Sellers with enough history to be judged,667.0,sellers
+Sellers with no sale after signature (at risk),56.072,%
+Seller-risk model ROC-AUC (cross-validation),0.5823,score
+Seller-risk model: cross-validation standard deviation,0.055,score
+ROC-AUC of a random model,0.5,score
+Seller profiles (clusters),6.0,clusters
+Cluster silhouette,0.261,score

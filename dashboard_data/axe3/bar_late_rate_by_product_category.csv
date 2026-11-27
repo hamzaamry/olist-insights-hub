@@ -1,0 +1,13 @@
+product_category,late_rate_pct,avg_delivery_days,orders
+furniture,7.35,14.3,8151
+unknown,7.31,12.77,1341
+health_beauty,7.26,12.03,11639
+auto_industry,7.08,12.18,4323
+baby_kids,7.08,12.13,6536
+electronics,6.84,13.12,14843
+home_garden,6.7,12.49,20611
+fashion,6.57,12.35,8782
+leisure_media,6.46,12.31,14948
+food_drink,5.78,10.21,934
+other,4.82,11.5,1931
+other (reference level),4.75,11.51,1917

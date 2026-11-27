@@ -1,0 +1,6 @@
+note
+"Scores come from a random stratified split: every period is seen in training, so performance on future orders is probably lower."
+"Judge the late-delivery model on PR-AUC against the late rate, not on accuracy (always predicting 'on time' already gives a high accuracy)."
+"Olist's promised date is deliberately padded, so its MAE is not a fair baseline; compare the regression with the train mean."
+"The model uses the payment approval delay, so the prediction is made after approval, not at the moment of purchase."
+Cluster structure is weak (low silhouette); the DBSCAN silhouette excludes noise points and is not comparable with K-Means.

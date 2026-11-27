@@ -1,0 +1,6 @@
+note
+A prospect is a customer with a single order or an unfinished order before the cutoff date; the target is a DELIVERED order after it.
+"Delivery / approval variables and the order status are recomputed as of the cutoff date, so nothing after it leaks into the features."
+"With about 1 % of positives the model is judged on PR-AUC against the conversion rate (the random baseline), never on accuracy."
+"Selected model: Gradient boosting, chosen on cross-validated PR-AUC; the test split was used once. Imputation and scaling are fitted on the training set only."
+"The features are weak predictors (the notebook's own correlations are close to 0): expect a modest lift, not a strong classifier."

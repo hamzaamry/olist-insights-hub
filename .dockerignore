@@ -1,0 +1,7 @@
+# Only app.py, load_results.py, .streamlit/ and dashboard_data/ are copied; keep the build context small and secret-free.
+*
+!app.py
+!load_results.py
+!requirements-dashboard.txt
+!.streamlit/
+!dashboard_data/

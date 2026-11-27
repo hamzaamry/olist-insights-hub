@@ -1,0 +1,16 @@
+kpi,value,unit
+Delivered orders analysed,95956.0,orders
+Late deliveries,6.7614,%
+Median delivery time,10.2095,days
+Average margin of the promised date,11.1828,days
+"Late-delivery model PR-AUC (test, random split)",0.15,score
+PR-AUC of a random model (late rate),0.0676,score
+Late-delivery model ROC-AUC (test),0.6949,score
+Recall at the chosen threshold,34.3606,%
+Precision at the chosen threshold,15.9002,%
+Late deliveries caught in the 10 % riskiest orders,25.8089,%
+Delivery-time model MAE (test),4.8606,days
+MAE of the train-mean baseline,6.3152,days
+Delivery-time model R2 (test),0.2521,score
+K-Means clusters,10.0,clusters
+K-Means silhouette (sample),0.1892,score

@@ -1,0 +1,16 @@
+table,rule,rows_affected
+sellers,doublons exacts supprimés,0
+sellers,doublons sur seller_id supprimés,0
+sellers,villes normalisées ou invalidées,27
+sellers,états invalides mis à vide,0
+orders,doublons sur order_id supprimés,0
+orders,dates de livraison antérieures à l'achat supprimées,166
+orders,commandes 'delivered' sans date de livraison exclues des délais,173
+order_items,"doublons (order_id, order_item_id) supprimés",0
+order_items,lignes avec clé manquante supprimées,0
+order_items,prix <= 0 ou frais de port < 0 supprimés,0
+order_items,clés orphelines (vendeur ou commande inconnus) supprimées,0
+order_reviews,doublons exacts supprimés,0
+order_reviews,notes hors de 1-5 supprimées,0
+order_reviews,avis multiples par commande (on garde le plus récent),551
+order_reviews,avis de commandes inconnues supprimés,0

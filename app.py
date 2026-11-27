@@ -130,6 +130,11 @@ def get_engine():
         return create_engine(setting("OLIST_DB_URL"))
     if not (setting("OLIST_SQL_SERVER") and setting("OLIST_SQL_PASSWORD")):
         return None
+    if setting("OLIST_SQL_DRIVER") == "pymssql":     # pip-only driver, no ODBC install (Docker image, no admin rights)
+        url = URL.create("mssql+pymssql", username=setting("OLIST_SQL_USER", "sa"), password=setting("OLIST_SQL_PASSWORD"),
+                         host=setting("OLIST_SQL_SERVER"), port=int(setting("OLIST_SQL_PORT", "1433")),
+                         database=setting("OLIST_SQL_DATABASE", "olist_dashboard"))
+        return create_engine(url, connect_args={"login_timeout": 5}, pool_pre_ping=True)
     url = URL.create(
         "mssql+pyodbc",
         username=setting("OLIST_SQL_USER", "sa"), password=setting("OLIST_SQL_PASSWORD"),

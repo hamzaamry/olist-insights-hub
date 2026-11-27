@@ -1,0 +1,4 @@
+cluster,at_risk_pct,avg_risk_score,sellers_scored
+Cluster 0,11.3,24.5,1184
+Cluster 1,100.0,87.7,6
+Cluster 2,10.1,28.0,79

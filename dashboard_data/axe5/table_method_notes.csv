@@ -1,0 +1,6 @@
+note
+A seller is 'at risk' when the average review is below 3.5 or at least 25 % of reviews are 1-2 stars; the definition is a business choice.
+"Features and target cover the same period: the model explains which sellers have bad reviews, it does not forecast future risk."
+"Only sellers with at least 10 reviewed items are scored; the count is of item rows, not of distinct reviews."
+"Clusters were built with the review variables, so the risk rate per cluster is partly circular; read it with the number of sellers."
+The ROC-AUC shown is the cross-validated one; the single test split is given for information only.

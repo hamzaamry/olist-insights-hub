@@ -1,0 +1,5 @@
+cluster,n_clients,recence_days,montant_total,frais_port,echeances,pct_multi_articles,pct_recurrent,pct_of_clients
+Cluster 0,22287,418.14,98.16,16.98,1.76,0.08,0.02,23.9
+Cluster 1,14407,190.76,372.72,51.01,3.14,0.36,0.05,15.4
+Cluster 2,20387,246.56,219.96,21.09,6.59,0.14,0.05,21.8
+Cluster 3,36276,141.11,84.29,15.22,1.47,0.05,0.02,38.9

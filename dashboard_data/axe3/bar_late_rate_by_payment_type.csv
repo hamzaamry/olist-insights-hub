@@ -1,0 +1,5 @@
+payment_type,late_rate_pct,avg_delivery_days,orders
+other (reference level),7.32,13.48,19085
+credit_card,6.67,12.34,72427
+voucher,6.07,12.49,2964
+debit_card,5.27,10.77,1480

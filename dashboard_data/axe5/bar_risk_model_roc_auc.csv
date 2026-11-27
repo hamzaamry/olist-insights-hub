@@ -1,0 +1,4 @@
+model,roc_auc_cv,roc_auc_single_test_split
+Random Forest,0.8234,0.819
+Gradient Boosting,0.8054,0.8219
+Reference: random model,0.5,0.5

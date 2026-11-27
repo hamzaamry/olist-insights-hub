@@ -1,0 +1,13 @@
+variable,correlation
+nb_commandes,0.031
+geolocation_lat,-0.0137
+delai_approbation,-0.0128
+delai_livraison,-0.0117
+s2,-0.0086
+recence,-0.0084
+mois_achat,0.0082
+geolocation_lng,-0.0076
+jour_semaine,-0.0031
+s1,-0.0011
+livree,-0.0008
+retard,-0.0006

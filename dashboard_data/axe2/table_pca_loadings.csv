@@ -1,0 +1,10 @@
+variable,pc1,pc2
+nb_commandes,-0.013,-0.021
+geolocation_lat,-0.044,0.718
+geolocation_lng,-0.076,0.614
+delai_livraison,-0.209,0.712
+retard,-0.455,0.339
+delai_approbation,-0.084,0.189
+recence,0.945,0.213
+mois_achat,-0.938,-0.21
+jour_semaine,-0.038,0.018

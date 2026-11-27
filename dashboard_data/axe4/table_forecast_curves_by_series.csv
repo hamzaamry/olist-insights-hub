@@ -1,0 +1,1288 @@
+series,week,curve,value
+auto,2017-12-03,Actual,80.0
+auto,2017-12-10,Actual,85.0
+auto,2017-12-17,Actual,85.0
+auto,2017-12-24,Actual,46.0
+auto,2017-12-31,Actual,20.0
+auto,2018-01-07,Actual,54.0
+auto,2018-01-14,Actual,49.0
+auto,2018-01-21,Actual,81.0
+auto,2018-01-28,Actual,53.0
+auto,2018-02-04,Actual,73.0
+auto,2018-02-11,Actual,52.0
+auto,2018-02-18,Actual,95.0
+auto,2018-02-25,Actual,87.0
+auto,2018-03-04,Actual,75.0
+auto,2018-03-11,Actual,65.0
+auto,2018-03-18,Actual,80.0
+auto,2018-03-25,Actual,93.0
+auto,2018-04-01,Actual,72.0
+auto,2018-04-08,Actual,87.0
+auto,2018-04-15,Actual,87.0
+auto,2018-04-22,Actual,80.0
+auto,2018-04-29,Actual,73.0
+auto,2018-05-06,Actual,78.0
+auto,2018-05-13,Actual,90.0
+auto,2018-05-20,Actual,96.0
+auto,2018-05-27,Actual,37.0
+auto,2018-06-03,Actual,41.0
+auto,2018-06-10,Actual,79.0
+auto,2018-06-17,Actual,55.0
+auto,2018-06-24,Actual,73.0
+auto,2018-07-01,Actual,69.0
+auto,2018-07-08,Actual,59.0
+auto,2018-07-15,Actual,55.0
+auto,2018-07-22,Actual,93.0
+auto,2018-07-29,Actual,97.0
+auto,2018-08-05,Actual,99.0
+auto,2018-08-12,Actual,135.0
+auto,2018-08-19,Actual,103.0
+auto,2018-08-26,Actual,59.0
+auto,2018-06-03,Ensemble (mean of models),58.9
+auto,2018-06-10,Ensemble (mean of models),66.2
+auto,2018-06-17,Ensemble (mean of models),68.3
+auto,2018-06-24,Ensemble (mean of models),68.1
+auto,2018-07-01,Ensemble (mean of models),69.2
+auto,2018-07-08,Ensemble (mean of models),68.7
+auto,2018-07-15,Ensemble (mean of models),69.7
+auto,2018-07-22,Ensemble (mean of models),69.2
+auto,2018-07-29,Ensemble (mean of models),70.1
+auto,2018-08-05,Ensemble (mean of models),69.6
+auto,2018-08-12,Ensemble (mean of models),70.5
+auto,2018-08-19,Ensemble (mean of models),70.0
+auto,2018-08-26,Ensemble (mean of models),71.0
+auto,2018-06-03,Random Forest,57.7
+auto,2018-06-10,Random Forest,78.1
+auto,2018-06-17,Random Forest,79.2
+auto,2018-06-24,Random Forest,78.7
+auto,2018-07-01,Random Forest,79.2
+auto,2018-07-08,Random Forest,78.7
+auto,2018-07-15,Random Forest,79.2
+auto,2018-07-22,Random Forest,78.7
+auto,2018-07-29,Random Forest,79.2
+auto,2018-08-05,Random Forest,78.7
+auto,2018-08-12,Random Forest,79.2
+auto,2018-08-19,Random Forest,78.7
+auto,2018-08-26,Random Forest,79.2
+auto,2018-06-03,Naive (mean of last 4 weeks),75.2
+auto,2018-06-10,Naive (mean of last 4 weeks),75.2
+auto,2018-06-17,Naive (mean of last 4 weeks),75.2
+auto,2018-06-24,Naive (mean of last 4 weeks),75.2
+auto,2018-07-01,Naive (mean of last 4 weeks),75.2
+auto,2018-07-08,Naive (mean of last 4 weeks),75.2
+auto,2018-07-15,Naive (mean of last 4 weeks),75.2
+auto,2018-07-22,Naive (mean of last 4 weeks),75.2
+auto,2018-07-29,Naive (mean of last 4 weeks),75.2
+auto,2018-08-05,Naive (mean of last 4 weeks),75.2
+auto,2018-08-12,Naive (mean of last 4 weeks),75.2
+auto,2018-08-19,Naive (mean of last 4 weeks),75.2
+auto,2018-08-26,Naive (mean of last 4 weeks),75.2
+auto,2018-06-03,Ridge regression,65.8
+auto,2018-06-10,Ridge regression,76.7
+auto,2018-06-17,Ridge regression,81.3
+auto,2018-06-24,Ridge regression,83.6
+auto,2018-07-01,Ridge regression,85.1
+auto,2018-07-08,Ridge regression,86.3
+auto,2018-07-15,Ridge regression,87.4
+auto,2018-07-22,Ridge regression,88.5
+auto,2018-07-29,Ridge regression,89.5
+auto,2018-08-05,Ridge regression,90.6
+auto,2018-08-12,Ridge regression,91.7
+auto,2018-08-19,Ridge regression,92.7
+auto,2018-08-26,Ridge regression,93.8
+auto,2018-06-03,SARIMA,60.7
+auto,2018-06-10,SARIMA,67.2
+auto,2018-06-17,SARIMA,69.1
+auto,2018-06-24,SARIMA,69.6
+auto,2018-07-01,SARIMA,69.7
+auto,2018-07-08,SARIMA,69.7
+auto,2018-07-15,SARIMA,69.7
+auto,2018-07-22,SARIMA,69.7
+auto,2018-07-29,SARIMA,69.7
+auto,2018-08-05,SARIMA,69.7
+auto,2018-08-12,SARIMA,69.7
+auto,2018-08-19,SARIMA,69.7
+auto,2018-08-26,SARIMA,69.7
+auto,2018-06-03,XGBoost,35.3
+auto,2018-06-10,XGBoost,33.6
+auto,2018-06-17,XGBoost,36.8
+auto,2018-06-24,XGBoost,33.6
+auto,2018-07-01,XGBoost,36.8
+auto,2018-07-08,XGBoost,33.6
+auto,2018-07-15,XGBoost,36.8
+auto,2018-07-22,XGBoost,33.6
+auto,2018-07-29,XGBoost,36.8
+auto,2018-08-05,XGBoost,33.6
+auto,2018-08-12,XGBoost,36.8
+auto,2018-08-19,XGBoost,33.6
+auto,2018-08-26,XGBoost,36.8
+bed_bath_table,2017-12-03,Actual,236.0
+bed_bath_table,2017-12-10,Actual,137.0
+bed_bath_table,2017-12-17,Actual,122.0
+bed_bath_table,2017-12-24,Actual,105.0
+bed_bath_table,2017-12-31,Actual,99.0
+bed_bath_table,2018-01-07,Actual,158.0
+bed_bath_table,2018-01-14,Actual,189.0
+bed_bath_table,2018-01-21,Actual,179.0
+bed_bath_table,2018-01-28,Actual,199.0
+bed_bath_table,2018-02-04,Actual,205.0
+bed_bath_table,2018-02-11,Actual,200.0
+bed_bath_table,2018-02-18,Actual,181.0
+bed_bath_table,2018-02-25,Actual,143.0
+bed_bath_table,2018-03-04,Actual,164.0
+bed_bath_table,2018-03-11,Actual,155.0
+bed_bath_table,2018-03-18,Actual,172.0
+bed_bath_table,2018-03-25,Actual,210.0
+bed_bath_table,2018-04-01,Actual,162.0
+bed_bath_table,2018-04-08,Actual,170.0
+bed_bath_table,2018-04-15,Actual,179.0
+bed_bath_table,2018-04-22,Actual,180.0
+bed_bath_table,2018-04-29,Actual,161.0
+bed_bath_table,2018-05-06,Actual,184.0
+bed_bath_table,2018-05-13,Actual,163.0
+bed_bath_table,2018-05-20,Actual,215.0
+bed_bath_table,2018-05-27,Actual,132.0
+bed_bath_table,2018-06-03,Actual,129.0
+bed_bath_table,2018-06-10,Actual,198.0
+bed_bath_table,2018-06-17,Actual,182.0
+bed_bath_table,2018-06-24,Actual,193.0
+bed_bath_table,2018-07-01,Actual,154.0
+bed_bath_table,2018-07-08,Actual,125.0
+bed_bath_table,2018-07-15,Actual,79.0
+bed_bath_table,2018-07-22,Actual,182.0
+bed_bath_table,2018-07-29,Actual,150.0
+bed_bath_table,2018-08-05,Actual,197.0
+bed_bath_table,2018-08-12,Actual,193.0
+bed_bath_table,2018-08-19,Actual,211.0
+bed_bath_table,2018-08-26,Actual,104.0
+bed_bath_table,2018-06-03,Ensemble (mean of models),162.8
+bed_bath_table,2018-06-10,Ensemble (mean of models),163.8
+bed_bath_table,2018-06-17,Ensemble (mean of models),165.1
+bed_bath_table,2018-06-24,Ensemble (mean of models),162.1
+bed_bath_table,2018-07-01,Ensemble (mean of models),168.7
+bed_bath_table,2018-07-08,Ensemble (mean of models),163.5
+bed_bath_table,2018-07-15,Ensemble (mean of models),170.2
+bed_bath_table,2018-07-22,Ensemble (mean of models),164.3
+bed_bath_table,2018-07-29,Ensemble (mean of models),171.1
+bed_bath_table,2018-08-05,Ensemble (mean of models),165.2
+bed_bath_table,2018-08-12,Ensemble (mean of models),171.9
+bed_bath_table,2018-08-19,Ensemble (mean of models),166.1
+bed_bath_table,2018-08-26,Ensemble (mean of models),172.8
+bed_bath_table,2018-06-03,Random Forest,179.8
+bed_bath_table,2018-06-10,Random Forest,167.4
+bed_bath_table,2018-06-17,Random Forest,181.2
+bed_bath_table,2018-06-24,Random Forest,165.9
+bed_bath_table,2018-07-01,Random Forest,181.0
+bed_bath_table,2018-07-08,Random Forest,165.9
+bed_bath_table,2018-07-15,Random Forest,181.0
+bed_bath_table,2018-07-22,Random Forest,165.9
+bed_bath_table,2018-07-29,Random Forest,181.0
+bed_bath_table,2018-08-05,Random Forest,165.9
+bed_bath_table,2018-08-12,Random Forest,181.0
+bed_bath_table,2018-08-19,Random Forest,165.9
+bed_bath_table,2018-08-26,Random Forest,181.0
+bed_bath_table,2018-06-03,Naive (mean of last 4 weeks),173.5
+bed_bath_table,2018-06-10,Naive (mean of last 4 weeks),173.5
+bed_bath_table,2018-06-17,Naive (mean of last 4 weeks),173.5
+bed_bath_table,2018-06-24,Naive (mean of last 4 weeks),173.5
+bed_bath_table,2018-07-01,Naive (mean of last 4 weeks),173.5
+bed_bath_table,2018-07-08,Naive (mean of last 4 weeks),173.5
+bed_bath_table,2018-07-15,Naive (mean of last 4 weeks),173.5
+bed_bath_table,2018-07-22,Naive (mean of last 4 weeks),173.5
+bed_bath_table,2018-07-29,Naive (mean of last 4 weeks),173.5
+bed_bath_table,2018-08-05,Naive (mean of last 4 weeks),173.5
+bed_bath_table,2018-08-12,Naive (mean of last 4 weeks),173.5
+bed_bath_table,2018-08-19,Naive (mean of last 4 weeks),173.5
+bed_bath_table,2018-08-26,Naive (mean of last 4 weeks),173.5
+bed_bath_table,2018-06-03,Ridge regression,182.2
+bed_bath_table,2018-06-10,Ridge regression,198.4
+bed_bath_table,2018-06-17,Ridge regression,204.6
+bed_bath_table,2018-06-24,Ridge regression,207.9
+bed_bath_table,2018-07-01,Ridge regression,210.4
+bed_bath_table,2018-07-08,Ridge regression,212.7
+bed_bath_table,2018-07-15,Ridge regression,214.8
+bed_bath_table,2018-07-22,Ridge regression,217.0
+bed_bath_table,2018-07-29,Ridge regression,219.1
+bed_bath_table,2018-08-05,Ridge regression,221.2
+bed_bath_table,2018-08-12,Ridge regression,223.4
+bed_bath_table,2018-08-19,Ridge regression,225.5
+bed_bath_table,2018-08-26,Ridge regression,227.6
+bed_bath_table,2018-06-03,SARIMA,153.2
+bed_bath_table,2018-06-10,SARIMA,160.9
+bed_bath_table,2018-06-17,SARIMA,163.7
+bed_bath_table,2018-06-24,SARIMA,164.7
+bed_bath_table,2018-07-01,SARIMA,165.1
+bed_bath_table,2018-07-08,SARIMA,165.2
+bed_bath_table,2018-07-15,SARIMA,165.2
+bed_bath_table,2018-07-22,SARIMA,165.3
+bed_bath_table,2018-07-29,SARIMA,165.3
+bed_bath_table,2018-08-05,SARIMA,165.3
+bed_bath_table,2018-08-12,SARIMA,165.3
+bed_bath_table,2018-08-19,SARIMA,165.3
+bed_bath_table,2018-08-26,SARIMA,165.3
+bed_bath_table,2018-06-03,XGBoost,125.0
+bed_bath_table,2018-06-10,XGBoost,118.6
+bed_bath_table,2018-06-17,XGBoost,102.7
+bed_bath_table,2018-06-24,XGBoost,98.3
+bed_bath_table,2018-07-01,XGBoost,113.3
+bed_bath_table,2018-07-08,XGBoost,100.1
+bed_bath_table,2018-07-15,XGBoost,116.6
+bed_bath_table,2018-07-22,XGBoost,100.1
+bed_bath_table,2018-07-29,XGBoost,116.6
+bed_bath_table,2018-08-05,XGBoost,100.1
+bed_bath_table,2018-08-12,XGBoost,116.6
+bed_bath_table,2018-08-19,XGBoost,100.1
+bed_bath_table,2018-08-26,XGBoost,116.6
+computers_accessories,2017-12-03,Actual,138.0
+computers_accessories,2017-12-10,Actual,88.0
+computers_accessories,2017-12-17,Actual,56.0
+computers_accessories,2017-12-24,Actual,66.0
+computers_accessories,2017-12-31,Actual,38.0
+computers_accessories,2018-01-07,Actual,82.0
+computers_accessories,2018-01-14,Actual,174.0
+computers_accessories,2018-01-21,Actual,147.0
+computers_accessories,2018-01-28,Actual,170.0
+computers_accessories,2018-02-04,Actual,214.0
+computers_accessories,2018-02-11,Actual,209.0
+computers_accessories,2018-02-18,Actual,205.0
+computers_accessories,2018-02-25,Actual,296.0
+computers_accessories,2018-03-04,Actual,284.0
+computers_accessories,2018-03-11,Actual,175.0
+computers_accessories,2018-03-18,Actual,134.0
+computers_accessories,2018-03-25,Actual,181.0
+computers_accessories,2018-04-01,Actual,154.0
+computers_accessories,2018-04-08,Actual,152.0
+computers_accessories,2018-04-15,Actual,104.0
+computers_accessories,2018-04-22,Actual,141.0
+computers_accessories,2018-04-29,Actual,99.0
+computers_accessories,2018-05-06,Actual,105.0
+computers_accessories,2018-05-13,Actual,132.0
+computers_accessories,2018-05-20,Actual,124.0
+computers_accessories,2018-05-27,Actual,73.0
+computers_accessories,2018-06-03,Actual,49.0
+computers_accessories,2018-06-10,Actual,111.0
+computers_accessories,2018-06-17,Actual,79.0
+computers_accessories,2018-06-24,Actual,104.0
+computers_accessories,2018-07-01,Actual,103.0
+computers_accessories,2018-07-08,Actual,78.0
+computers_accessories,2018-07-15,Actual,65.0
+computers_accessories,2018-07-22,Actual,103.0
+computers_accessories,2018-07-29,Actual,113.0
+computers_accessories,2018-08-05,Actual,147.0
+computers_accessories,2018-08-12,Actual,128.0
+computers_accessories,2018-08-19,Actual,123.0
+computers_accessories,2018-08-26,Actual,58.0
+computers_accessories,2018-06-03,Ensemble (mean of models),83.4
+computers_accessories,2018-06-10,Ensemble (mean of models),90.2
+computers_accessories,2018-06-17,Ensemble (mean of models),89.2
+computers_accessories,2018-06-24,Ensemble (mean of models),92.9
+computers_accessories,2018-07-01,Ensemble (mean of models),92.9
+computers_accessories,2018-07-08,Ensemble (mean of models),95.5
+computers_accessories,2018-07-15,Ensemble (mean of models),95.0
+computers_accessories,2018-07-22,Ensemble (mean of models),97.3
+computers_accessories,2018-07-29,Ensemble (mean of models),96.4
+computers_accessories,2018-08-05,Ensemble (mean of models),98.5
+computers_accessories,2018-08-12,Ensemble (mean of models),97.5
+computers_accessories,2018-08-19,Ensemble (mean of models),99.5
+computers_accessories,2018-08-26,Ensemble (mean of models),98.4
+computers_accessories,2018-06-03,Random Forest,101.3
+computers_accessories,2018-06-10,Random Forest,119.5
+computers_accessories,2018-06-17,Random Forest,111.8
+computers_accessories,2018-06-24,Random Forest,117.6
+computers_accessories,2018-07-01,Random Forest,112.3
+computers_accessories,2018-07-08,Random Forest,117.6
+computers_accessories,2018-07-15,Random Forest,112.3
+computers_accessories,2018-07-22,Random Forest,117.6
+computers_accessories,2018-07-29,Random Forest,112.3
+computers_accessories,2018-08-05,Random Forest,117.6
+computers_accessories,2018-08-12,Random Forest,112.3
+computers_accessories,2018-08-19,Random Forest,117.6
+computers_accessories,2018-08-26,Random Forest,112.3
+computers_accessories,2018-06-03,Naive (mean of last 4 weeks),108.5
+computers_accessories,2018-06-10,Naive (mean of last 4 weeks),108.5
+computers_accessories,2018-06-17,Naive (mean of last 4 weeks),108.5
+computers_accessories,2018-06-24,Naive (mean of last 4 weeks),108.5
+computers_accessories,2018-07-01,Naive (mean of last 4 weeks),108.5
+computers_accessories,2018-07-08,Naive (mean of last 4 weeks),108.5
+computers_accessories,2018-07-15,Naive (mean of last 4 weeks),108.5
+computers_accessories,2018-07-22,Naive (mean of last 4 weeks),108.5
+computers_accessories,2018-07-29,Naive (mean of last 4 weeks),108.5
+computers_accessories,2018-08-05,Naive (mean of last 4 weeks),108.5
+computers_accessories,2018-08-12,Naive (mean of last 4 weeks),108.5
+computers_accessories,2018-08-19,Naive (mean of last 4 weeks),108.5
+computers_accessories,2018-08-26,Naive (mean of last 4 weeks),108.5
+computers_accessories,2018-06-03,Ridge regression,97.4
+computers_accessories,2018-06-10,Ridge regression,115.3
+computers_accessories,2018-06-17,Ridge regression,128.5
+computers_accessories,2018-06-24,Ridge regression,138.4
+computers_accessories,2018-07-01,Ridge regression,146.0
+computers_accessories,2018-07-08,Ridge regression,151.9
+computers_accessories,2018-07-15,Ridge regression,156.6
+computers_accessories,2018-07-22,Ridge regression,160.5
+computers_accessories,2018-07-29,Ridge regression,163.8
+computers_accessories,2018-08-05,Ridge regression,166.7
+computers_accessories,2018-08-12,Ridge regression,169.2
+computers_accessories,2018-08-19,Ridge regression,171.6
+computers_accessories,2018-08-26,Ridge regression,173.7
+computers_accessories,2018-06-03,SARIMA,68.5
+computers_accessories,2018-06-10,SARIMA,70.6
+computers_accessories,2018-06-17,SARIMA,69.6
+computers_accessories,2018-06-24,SARIMA,70.0
+computers_accessories,2018-07-01,SARIMA,69.8
+computers_accessories,2018-07-08,SARIMA,69.9
+computers_accessories,2018-07-15,SARIMA,69.9
+computers_accessories,2018-07-22,SARIMA,69.9
+computers_accessories,2018-07-29,SARIMA,69.9
+computers_accessories,2018-08-05,SARIMA,69.9
+computers_accessories,2018-08-12,SARIMA,69.9
+computers_accessories,2018-08-19,SARIMA,69.9
+computers_accessories,2018-08-26,SARIMA,69.9
+computers_accessories,2018-06-03,XGBoost,41.4
+computers_accessories,2018-06-10,XGBoost,37.3
+computers_accessories,2018-06-17,XGBoost,27.5
+computers_accessories,2018-06-24,XGBoost,29.8
+computers_accessories,2018-07-01,XGBoost,27.7
+computers_accessories,2018-07-08,XGBoost,29.8
+computers_accessories,2018-07-15,XGBoost,27.7
+computers_accessories,2018-07-22,XGBoost,29.8
+computers_accessories,2018-07-29,XGBoost,27.7
+computers_accessories,2018-08-05,XGBoost,29.8
+computers_accessories,2018-08-12,XGBoost,27.7
+computers_accessories,2018-08-19,XGBoost,29.8
+computers_accessories,2018-08-26,XGBoost,27.7
+furniture_decor,2017-12-03,Actual,176.0
+furniture_decor,2017-12-10,Actual,106.0
+furniture_decor,2017-12-17,Actual,86.0
+furniture_decor,2017-12-24,Actual,66.0
+furniture_decor,2017-12-31,Actual,66.0
+furniture_decor,2018-01-07,Actual,142.0
+furniture_decor,2018-01-14,Actual,148.0
+furniture_decor,2018-01-21,Actual,169.0
+furniture_decor,2018-01-28,Actual,102.0
+furniture_decor,2018-02-04,Actual,79.0
+furniture_decor,2018-02-11,Actual,70.0
+furniture_decor,2018-02-18,Actual,119.0
+furniture_decor,2018-02-25,Actual,124.0
+furniture_decor,2018-03-04,Actual,149.0
+furniture_decor,2018-03-11,Actual,154.0
+furniture_decor,2018-03-18,Actual,111.0
+furniture_decor,2018-03-25,Actual,129.0
+furniture_decor,2018-04-01,Actual,120.0
+furniture_decor,2018-04-08,Actual,138.0
+furniture_decor,2018-04-15,Actual,118.0
+furniture_decor,2018-04-22,Actual,168.0
+furniture_decor,2018-04-29,Actual,129.0
+furniture_decor,2018-05-06,Actual,139.0
+furniture_decor,2018-05-13,Actual,173.0
+furniture_decor,2018-05-20,Actual,176.0
+furniture_decor,2018-05-27,Actual,81.0
+furniture_decor,2018-06-03,Actual,88.0
+furniture_decor,2018-06-10,Actual,68.0
+furniture_decor,2018-06-17,Actual,99.0
+furniture_decor,2018-06-24,Actual,87.0
+furniture_decor,2018-07-01,Actual,118.0
+furniture_decor,2018-07-08,Actual,89.0
+furniture_decor,2018-07-15,Actual,43.0
+furniture_decor,2018-07-22,Actual,116.0
+furniture_decor,2018-07-29,Actual,130.0
+furniture_decor,2018-08-05,Actual,146.0
+furniture_decor,2018-08-12,Actual,143.0
+furniture_decor,2018-08-19,Actual,124.0
+furniture_decor,2018-08-26,Actual,60.0
+furniture_decor,2018-06-03,Ensemble (mean of models),108.7
+furniture_decor,2018-06-10,Ensemble (mean of models),116.9
+furniture_decor,2018-06-17,Ensemble (mean of models),113.9
+furniture_decor,2018-06-24,Ensemble (mean of models),115.5
+furniture_decor,2018-07-01,Ensemble (mean of models),115.3
+furniture_decor,2018-07-08,Ensemble (mean of models),117.9
+furniture_decor,2018-07-15,Ensemble (mean of models),118.0
+furniture_decor,2018-07-22,Ensemble (mean of models),120.6
+furniture_decor,2018-07-29,Ensemble (mean of models),117.8
+furniture_decor,2018-08-05,Ensemble (mean of models),120.2
+furniture_decor,2018-08-12,Ensemble (mean of models),119.0
+furniture_decor,2018-08-19,Ensemble (mean of models),121.7
+furniture_decor,2018-08-26,Ensemble (mean of models),118.9
+furniture_decor,2018-06-03,Random Forest,98.1
+furniture_decor,2018-06-10,Random Forest,98.7
+furniture_decor,2018-06-17,Random Forest,99.7
+furniture_decor,2018-06-24,Random Forest,99.5
+furniture_decor,2018-07-01,Random Forest,99.7
+furniture_decor,2018-07-08,Random Forest,99.5
+furniture_decor,2018-07-15,Random Forest,99.7
+furniture_decor,2018-07-22,Random Forest,99.5
+furniture_decor,2018-07-29,Random Forest,99.7
+furniture_decor,2018-08-05,Random Forest,99.5
+furniture_decor,2018-08-12,Random Forest,99.7
+furniture_decor,2018-08-19,Random Forest,99.5
+furniture_decor,2018-08-26,Random Forest,99.7
+furniture_decor,2018-06-03,Naive (mean of last 4 weeks),142.2
+furniture_decor,2018-06-10,Naive (mean of last 4 weeks),142.2
+furniture_decor,2018-06-17,Naive (mean of last 4 weeks),142.2
+furniture_decor,2018-06-24,Naive (mean of last 4 weeks),142.2
+furniture_decor,2018-07-01,Naive (mean of last 4 weeks),142.2
+furniture_decor,2018-07-08,Naive (mean of last 4 weeks),142.2
+furniture_decor,2018-07-15,Naive (mean of last 4 weeks),142.2
+furniture_decor,2018-07-22,Naive (mean of last 4 weeks),142.2
+furniture_decor,2018-07-29,Naive (mean of last 4 weeks),142.2
+furniture_decor,2018-08-05,Naive (mean of last 4 weeks),142.2
+furniture_decor,2018-08-12,Naive (mean of last 4 weeks),142.2
+furniture_decor,2018-08-19,Naive (mean of last 4 weeks),142.2
+furniture_decor,2018-08-26,Naive (mean of last 4 weeks),142.2
+furniture_decor,2018-06-03,Ridge regression,120.8
+furniture_decor,2018-06-10,Ridge regression,136.7
+furniture_decor,2018-06-17,Ridge regression,143.6
+furniture_decor,2018-06-24,Ridge regression,147.0
+furniture_decor,2018-07-01,Ridge regression,149.2
+furniture_decor,2018-07-08,Ridge regression,150.8
+furniture_decor,2018-07-15,Ridge regression,152.3
+furniture_decor,2018-07-22,Ridge regression,153.8
+furniture_decor,2018-07-29,Ridge regression,155.2
+furniture_decor,2018-08-05,Ridge regression,156.6
+furniture_decor,2018-08-12,Ridge regression,158.0
+furniture_decor,2018-08-19,Ridge regression,159.4
+furniture_decor,2018-08-26,Ridge regression,160.7
+furniture_decor,2018-06-03,SARIMA,107.8
+furniture_decor,2018-06-10,SARIMA,119.0
+furniture_decor,2018-06-17,SARIMA,123.7
+furniture_decor,2018-06-24,SARIMA,125.6
+furniture_decor,2018-07-01,SARIMA,126.4
+furniture_decor,2018-07-08,SARIMA,126.8
+furniture_decor,2018-07-15,SARIMA,126.9
+furniture_decor,2018-07-22,SARIMA,127.0
+furniture_decor,2018-07-29,SARIMA,127.0
+furniture_decor,2018-08-05,SARIMA,127.0
+furniture_decor,2018-08-12,SARIMA,127.0
+furniture_decor,2018-08-19,SARIMA,127.0
+furniture_decor,2018-08-26,SARIMA,127.0
+furniture_decor,2018-06-03,XGBoost,74.5
+furniture_decor,2018-06-10,XGBoost,87.9
+furniture_decor,2018-06-17,XGBoost,60.2
+furniture_decor,2018-06-24,XGBoost,63.2
+furniture_decor,2018-07-01,XGBoost,58.8
+furniture_decor,2018-07-08,XGBoost,70.0
+furniture_decor,2018-07-15,XGBoost,68.8
+furniture_decor,2018-07-22,XGBoost,80.6
+furniture_decor,2018-07-29,XGBoost,64.7
+furniture_decor,2018-08-05,XGBoost,75.7
+furniture_decor,2018-08-12,XGBoost,68.0
+furniture_decor,2018-08-19,XGBoost,80.6
+furniture_decor,2018-08-26,XGBoost,64.7
+garden_tools,2017-12-03,Actual,97.0
+garden_tools,2017-12-10,Actual,106.0
+garden_tools,2017-12-17,Actual,77.0
+garden_tools,2017-12-24,Actual,47.0
+garden_tools,2017-12-31,Actual,72.0
+garden_tools,2018-01-07,Actual,36.0
+garden_tools,2018-01-14,Actual,58.0
+garden_tools,2018-01-21,Actual,52.0
+garden_tools,2018-01-28,Actual,66.0
+garden_tools,2018-02-04,Actual,59.0
+garden_tools,2018-02-11,Actual,82.0
+garden_tools,2018-02-18,Actual,90.0
+garden_tools,2018-02-25,Actual,42.0
+garden_tools,2018-03-04,Actual,74.0
+garden_tools,2018-03-11,Actual,55.0
+garden_tools,2018-03-18,Actual,56.0
+garden_tools,2018-03-25,Actual,60.0
+garden_tools,2018-04-01,Actual,64.0
+garden_tools,2018-04-08,Actual,41.0
+garden_tools,2018-04-15,Actual,50.0
+garden_tools,2018-04-22,Actual,86.0
+garden_tools,2018-04-29,Actual,73.0
+garden_tools,2018-05-06,Actual,96.0
+garden_tools,2018-05-13,Actual,61.0
+garden_tools,2018-05-20,Actual,85.0
+garden_tools,2018-05-27,Actual,45.0
+garden_tools,2018-06-03,Actual,28.0
+garden_tools,2018-06-10,Actual,47.0
+garden_tools,2018-06-17,Actual,41.0
+garden_tools,2018-06-24,Actual,30.0
+garden_tools,2018-07-01,Actual,71.0
+garden_tools,2018-07-08,Actual,36.0
+garden_tools,2018-07-15,Actual,22.0
+garden_tools,2018-07-22,Actual,40.0
+garden_tools,2018-07-29,Actual,58.0
+garden_tools,2018-08-05,Actual,32.0
+garden_tools,2018-08-12,Actual,52.0
+garden_tools,2018-08-19,Actual,41.0
+garden_tools,2018-08-26,Actual,18.0
+garden_tools,2018-06-03,Ensemble (mean of models),69.0
+garden_tools,2018-06-10,Ensemble (mean of models),69.8
+garden_tools,2018-06-17,Ensemble (mean of models),71.7
+garden_tools,2018-06-24,Ensemble (mean of models),68.7
+garden_tools,2018-07-01,Ensemble (mean of models),72.2
+garden_tools,2018-07-08,Ensemble (mean of models),69.1
+garden_tools,2018-07-15,Ensemble (mean of models),72.5
+garden_tools,2018-07-22,Ensemble (mean of models),69.4
+garden_tools,2018-07-29,Ensemble (mean of models),72.9
+garden_tools,2018-08-05,Ensemble (mean of models),69.7
+garden_tools,2018-08-12,Ensemble (mean of models),73.2
+garden_tools,2018-08-19,Ensemble (mean of models),70.0
+garden_tools,2018-08-26,Ensemble (mean of models),73.5
+garden_tools,2018-06-03,Random Forest,74.2
+garden_tools,2018-06-10,Random Forest,71.3
+garden_tools,2018-06-17,Random Forest,71.4
+garden_tools,2018-06-24,Random Forest,71.4
+garden_tools,2018-07-01,Random Forest,71.4
+garden_tools,2018-07-08,Random Forest,71.4
+garden_tools,2018-07-15,Random Forest,71.4
+garden_tools,2018-07-22,Random Forest,71.4
+garden_tools,2018-07-29,Random Forest,71.4
+garden_tools,2018-08-05,Random Forest,71.4
+garden_tools,2018-08-12,Random Forest,71.4
+garden_tools,2018-08-19,Random Forest,71.4
+garden_tools,2018-08-26,Random Forest,71.4
+garden_tools,2018-06-03,Naive (mean of last 4 weeks),71.8
+garden_tools,2018-06-10,Naive (mean of last 4 weeks),71.8
+garden_tools,2018-06-17,Naive (mean of last 4 weeks),71.8
+garden_tools,2018-06-24,Naive (mean of last 4 weeks),71.8
+garden_tools,2018-07-01,Naive (mean of last 4 weeks),71.8
+garden_tools,2018-07-08,Naive (mean of last 4 weeks),71.8
+garden_tools,2018-07-15,Naive (mean of last 4 weeks),71.8
+garden_tools,2018-07-22,Naive (mean of last 4 weeks),71.8
+garden_tools,2018-07-29,Naive (mean of last 4 weeks),71.8
+garden_tools,2018-08-05,Naive (mean of last 4 weeks),71.8
+garden_tools,2018-08-12,Naive (mean of last 4 weeks),71.8
+garden_tools,2018-08-19,Naive (mean of last 4 weeks),71.8
+garden_tools,2018-08-26,Naive (mean of last 4 weeks),71.8
+garden_tools,2018-06-03,Ridge regression,73.2
+garden_tools,2018-06-10,Ridge regression,80.9
+garden_tools,2018-06-17,Ridge regression,83.5
+garden_tools,2018-06-24,Ridge regression,84.8
+garden_tools,2018-07-01,Ridge regression,85.7
+garden_tools,2018-07-08,Ridge regression,86.6
+garden_tools,2018-07-15,Ridge regression,87.4
+garden_tools,2018-07-22,Ridge regression,88.2
+garden_tools,2018-07-29,Ridge regression,89.1
+garden_tools,2018-08-05,Ridge regression,89.9
+garden_tools,2018-08-12,Ridge regression,90.7
+garden_tools,2018-08-19,Ridge regression,91.5
+garden_tools,2018-08-26,Ridge regression,92.3
+garden_tools,2018-06-03,SARIMA,68.2
+garden_tools,2018-06-10,SARIMA,66.5
+garden_tools,2018-06-17,SARIMA,66.6
+garden_tools,2018-06-24,SARIMA,66.6
+garden_tools,2018-07-01,SARIMA,66.6
+garden_tools,2018-07-08,SARIMA,66.6
+garden_tools,2018-07-15,SARIMA,66.6
+garden_tools,2018-07-22,SARIMA,66.6
+garden_tools,2018-07-29,SARIMA,66.6
+garden_tools,2018-08-05,SARIMA,66.6
+garden_tools,2018-08-12,SARIMA,66.6
+garden_tools,2018-08-19,SARIMA,66.6
+garden_tools,2018-08-26,SARIMA,66.6
+garden_tools,2018-06-03,XGBoost,57.7
+garden_tools,2018-06-10,XGBoost,58.8
+garden_tools,2018-06-17,XGBoost,65.1
+garden_tools,2018-06-24,XGBoost,49.0
+garden_tools,2018-07-01,XGBoost,65.6
+garden_tools,2018-07-08,XGBoost,49.0
+garden_tools,2018-07-15,XGBoost,65.6
+garden_tools,2018-07-22,XGBoost,49.0
+garden_tools,2018-07-29,XGBoost,65.6
+garden_tools,2018-08-05,XGBoost,49.0
+garden_tools,2018-08-12,XGBoost,65.6
+garden_tools,2018-08-19,XGBoost,49.0
+garden_tools,2018-08-26,XGBoost,65.6
+health_beauty,2017-12-03,Actual,183.0
+health_beauty,2017-12-10,Actual,137.0
+health_beauty,2017-12-17,Actual,118.0
+health_beauty,2017-12-24,Actual,81.0
+health_beauty,2017-12-31,Actual,58.0
+health_beauty,2018-01-07,Actual,108.0
+health_beauty,2018-01-14,Actual,153.0
+health_beauty,2018-01-21,Actual,158.0
+health_beauty,2018-01-28,Actual,148.0
+health_beauty,2018-02-04,Actual,130.0
+health_beauty,2018-02-11,Actual,146.0
+health_beauty,2018-02-18,Actual,171.0
+health_beauty,2018-02-25,Actual,166.0
+health_beauty,2018-03-04,Actual,190.0
+health_beauty,2018-03-11,Actual,170.0
+health_beauty,2018-03-18,Actual,137.0
+health_beauty,2018-03-25,Actual,139.0
+health_beauty,2018-04-01,Actual,131.0
+health_beauty,2018-04-08,Actual,144.0
+health_beauty,2018-04-15,Actual,162.0
+health_beauty,2018-04-22,Actual,151.0
+health_beauty,2018-04-29,Actual,177.0
+health_beauty,2018-05-06,Actual,226.0
+health_beauty,2018-05-13,Actual,240.0
+health_beauty,2018-05-20,Actual,164.0
+health_beauty,2018-05-27,Actual,95.0
+health_beauty,2018-06-03,Actual,113.0
+health_beauty,2018-06-10,Actual,192.0
+health_beauty,2018-06-17,Actual,223.0
+health_beauty,2018-06-24,Actual,224.0
+health_beauty,2018-07-01,Actual,188.0
+health_beauty,2018-07-08,Actual,181.0
+health_beauty,2018-07-15,Actual,141.0
+health_beauty,2018-07-22,Actual,215.0
+health_beauty,2018-07-29,Actual,167.0
+health_beauty,2018-08-05,Actual,237.0
+health_beauty,2018-08-12,Actual,253.0
+health_beauty,2018-08-19,Actual,235.0
+health_beauty,2018-08-26,Actual,146.0
+health_beauty,2018-06-03,Ensemble (mean of models),124.4
+health_beauty,2018-06-10,Ensemble (mean of models),129.1
+health_beauty,2018-06-17,Ensemble (mean of models),136.4
+health_beauty,2018-06-24,Ensemble (mean of models),134.2
+health_beauty,2018-07-01,Ensemble (mean of models),136.7
+health_beauty,2018-07-08,Ensemble (mean of models),136.8
+health_beauty,2018-07-15,Ensemble (mean of models),138.0
+health_beauty,2018-07-22,Ensemble (mean of models),137.8
+health_beauty,2018-07-29,Ensemble (mean of models),138.8
+health_beauty,2018-08-05,Ensemble (mean of models),138.6
+health_beauty,2018-08-12,Ensemble (mean of models),139.7
+health_beauty,2018-08-19,Ensemble (mean of models),139.5
+health_beauty,2018-08-26,Ensemble (mean of models),140.5
+health_beauty,2018-06-03,Random Forest,136.4
+health_beauty,2018-06-10,Random Forest,150.1
+health_beauty,2018-06-17,Random Forest,160.1
+health_beauty,2018-06-24,Random Forest,154.5
+health_beauty,2018-07-01,Random Forest,159.4
+health_beauty,2018-07-08,Random Forest,155.6
+health_beauty,2018-07-15,Random Forest,158.7
+health_beauty,2018-07-22,Random Forest,155.6
+health_beauty,2018-07-29,Random Forest,158.7
+health_beauty,2018-08-05,Random Forest,155.6
+health_beauty,2018-08-12,Random Forest,158.7
+health_beauty,2018-08-19,Random Forest,155.6
+health_beauty,2018-08-26,Random Forest,158.7
+health_beauty,2018-06-03,Naive (mean of last 4 weeks),181.2
+health_beauty,2018-06-10,Naive (mean of last 4 weeks),181.2
+health_beauty,2018-06-17,Naive (mean of last 4 weeks),181.2
+health_beauty,2018-06-24,Naive (mean of last 4 weeks),181.2
+health_beauty,2018-07-01,Naive (mean of last 4 weeks),181.2
+health_beauty,2018-07-08,Naive (mean of last 4 weeks),181.2
+health_beauty,2018-07-15,Naive (mean of last 4 weeks),181.2
+health_beauty,2018-07-22,Naive (mean of last 4 weeks),181.2
+health_beauty,2018-07-29,Naive (mean of last 4 weeks),181.2
+health_beauty,2018-08-05,Naive (mean of last 4 weeks),181.2
+health_beauty,2018-08-12,Naive (mean of last 4 weeks),181.2
+health_beauty,2018-08-19,Naive (mean of last 4 weeks),181.2
+health_beauty,2018-08-26,Naive (mean of last 4 weeks),181.2
+health_beauty,2018-06-03,Ridge regression,136.3
+health_beauty,2018-06-10,Ridge regression,156.8
+health_beauty,2018-06-17,Ridge regression,167.5
+health_beauty,2018-06-24,Ridge regression,173.6
+health_beauty,2018-07-01,Ridge regression,177.6
+health_beauty,2018-07-08,Ridge regression,180.6
+health_beauty,2018-07-15,Ridge regression,183.1
+health_beauty,2018-07-22,Ridge regression,185.4
+health_beauty,2018-07-29,Ridge regression,187.6
+health_beauty,2018-08-05,Ridge regression,189.7
+health_beauty,2018-08-12,Ridge regression,191.8
+health_beauty,2018-08-19,Ridge regression,193.9
+health_beauty,2018-08-26,Ridge regression,196.0
+health_beauty,2018-06-03,SARIMA,88.8
+health_beauty,2018-06-10,SARIMA,91.0
+health_beauty,2018-06-17,SARIMA,90.2
+health_beauty,2018-06-24,SARIMA,90.5
+health_beauty,2018-07-01,SARIMA,90.4
+health_beauty,2018-07-08,SARIMA,90.4
+health_beauty,2018-07-15,SARIMA,90.4
+health_beauty,2018-07-22,SARIMA,90.4
+health_beauty,2018-07-29,SARIMA,90.4
+health_beauty,2018-08-05,SARIMA,90.4
+health_beauty,2018-08-12,SARIMA,90.4
+health_beauty,2018-08-19,SARIMA,90.4
+health_beauty,2018-08-26,SARIMA,90.4
+health_beauty,2018-06-03,XGBoost,79.4
+health_beauty,2018-06-10,XGBoost,66.4
+health_beauty,2018-06-17,XGBoost,83.1
+health_beauty,2018-06-24,XGBoost,71.2
+health_beauty,2018-07-01,XGBoost,74.9
+health_beauty,2018-07-08,XGBoost,76.3
+health_beauty,2018-07-15,XGBoost,76.3
+health_beauty,2018-07-22,XGBoost,76.3
+health_beauty,2018-07-29,XGBoost,76.3
+health_beauty,2018-08-05,XGBoost,76.3
+health_beauty,2018-08-12,XGBoost,76.3
+health_beauty,2018-08-19,XGBoost,76.3
+health_beauty,2018-08-26,XGBoost,76.3
+housewares,2017-12-03,Actual,113.0
+housewares,2017-12-10,Actual,87.0
+housewares,2017-12-17,Actual,67.0
+housewares,2017-12-24,Actual,64.0
+housewares,2017-12-31,Actual,33.0
+housewares,2018-01-07,Actual,57.0
+housewares,2018-01-14,Actual,81.0
+housewares,2018-01-21,Actual,82.0
+housewares,2018-01-28,Actual,89.0
+housewares,2018-02-04,Actual,79.0
+housewares,2018-02-11,Actual,77.0
+housewares,2018-02-18,Actual,103.0
+housewares,2018-02-25,Actual,117.0
+housewares,2018-03-04,Actual,100.0
+housewares,2018-03-11,Actual,96.0
+housewares,2018-03-18,Actual,80.0
+housewares,2018-03-25,Actual,111.0
+housewares,2018-04-01,Actual,75.0
+housewares,2018-04-08,Actual,79.0
+housewares,2018-04-15,Actual,110.0
+housewares,2018-04-22,Actual,118.0
+housewares,2018-04-29,Actual,126.0
+housewares,2018-05-06,Actual,137.0
+housewares,2018-05-13,Actual,172.0
+housewares,2018-05-20,Actual,177.0
+housewares,2018-05-27,Actual,82.0
+housewares,2018-06-03,Actual,124.0
+housewares,2018-06-10,Actual,165.0
+housewares,2018-06-17,Actual,128.0
+housewares,2018-06-24,Actual,112.0
+housewares,2018-07-01,Actual,135.0
+housewares,2018-07-08,Actual,109.0
+housewares,2018-07-15,Actual,68.0
+housewares,2018-07-22,Actual,129.0
+housewares,2018-07-29,Actual,165.0
+housewares,2018-08-05,Actual,194.0
+housewares,2018-08-12,Actual,171.0
+housewares,2018-08-19,Actual,192.0
+housewares,2018-08-26,Actual,108.0
+housewares,2018-06-03,Ensemble (mean of models),109.3
+housewares,2018-06-10,Ensemble (mean of models),114.1
+housewares,2018-06-17,Ensemble (mean of models),118.3
+housewares,2018-06-24,Ensemble (mean of models),120.4
+housewares,2018-07-01,Ensemble (mean of models),120.8
+housewares,2018-07-08,Ensemble (mean of models),121.1
+housewares,2018-07-15,Ensemble (mean of models),121.4
+housewares,2018-07-22,Ensemble (mean of models),121.6
+housewares,2018-07-29,Ensemble (mean of models),121.9
+housewares,2018-08-05,Ensemble (mean of models),122.1
+housewares,2018-08-12,Ensemble (mean of models),122.3
+housewares,2018-08-19,Ensemble (mean of models),122.6
+housewares,2018-08-26,Ensemble (mean of models),122.8
+housewares,2018-06-03,Random Forest,110.7
+housewares,2018-06-10,Random Forest,119.5
+housewares,2018-06-17,Random Forest,133.2
+housewares,2018-06-24,Random Forest,140.8
+housewares,2018-07-01,Random Forest,140.8
+housewares,2018-07-08,Random Forest,140.8
+housewares,2018-07-15,Random Forest,140.8
+housewares,2018-07-22,Random Forest,140.8
+housewares,2018-07-29,Random Forest,140.8
+housewares,2018-08-05,Random Forest,140.8
+housewares,2018-08-12,Random Forest,140.8
+housewares,2018-08-19,Random Forest,140.8
+housewares,2018-08-26,Random Forest,140.8
+housewares,2018-06-03,Naive (mean of last 4 weeks),142.0
+housewares,2018-06-10,Naive (mean of last 4 weeks),142.0
+housewares,2018-06-17,Naive (mean of last 4 weeks),142.0
+housewares,2018-06-24,Naive (mean of last 4 weeks),142.0
+housewares,2018-07-01,Naive (mean of last 4 weeks),142.0
+housewares,2018-07-08,Naive (mean of last 4 weeks),142.0
+housewares,2018-07-15,Naive (mean of last 4 weeks),142.0
+housewares,2018-07-22,Naive (mean of last 4 weeks),142.0
+housewares,2018-07-29,Naive (mean of last 4 weeks),142.0
+housewares,2018-08-05,Naive (mean of last 4 weeks),142.0
+housewares,2018-08-12,Naive (mean of last 4 weeks),142.0
+housewares,2018-08-19,Naive (mean of last 4 weeks),142.0
+housewares,2018-08-26,Naive (mean of last 4 weeks),142.0
+housewares,2018-06-03,Ridge regression,100.5
+housewares,2018-06-10,Ridge regression,108.8
+housewares,2018-06-17,Ridge regression,112.9
+housewares,2018-06-24,Ridge regression,115.3
+housewares,2018-07-01,Ridge regression,117.0
+housewares,2018-07-08,Ridge regression,118.4
+housewares,2018-07-15,Ridge regression,119.6
+housewares,2018-07-22,Ridge regression,120.8
+housewares,2018-07-29,Ridge regression,122.0
+housewares,2018-08-05,Ridge regression,123.2
+housewares,2018-08-12,Ridge regression,124.4
+housewares,2018-08-19,Ridge regression,125.6
+housewares,2018-08-26,Ridge regression,126.8
+housewares,2018-06-03,SARIMA,106.6
+housewares,2018-06-10,SARIMA,114.7
+housewares,2018-06-17,SARIMA,117.3
+housewares,2018-06-24,SARIMA,118.2
+housewares,2018-07-01,SARIMA,118.5
+housewares,2018-07-08,SARIMA,118.6
+housewares,2018-07-15,SARIMA,118.6
+housewares,2018-07-22,SARIMA,118.6
+housewares,2018-07-29,SARIMA,118.7
+housewares,2018-08-05,SARIMA,118.7
+housewares,2018-08-12,SARIMA,118.7
+housewares,2018-08-19,SARIMA,118.7
+housewares,2018-08-26,SARIMA,118.7
+housewares,2018-06-03,XGBoost,86.8
+housewares,2018-06-10,XGBoost,85.8
+housewares,2018-06-17,XGBoost,85.8
+housewares,2018-06-24,XGBoost,85.8
+housewares,2018-07-01,XGBoost,85.8
+housewares,2018-07-08,XGBoost,85.8
+housewares,2018-07-15,XGBoost,85.8
+housewares,2018-07-22,XGBoost,85.8
+housewares,2018-07-29,XGBoost,85.8
+housewares,2018-08-05,XGBoost,85.8
+housewares,2018-08-12,XGBoost,85.8
+housewares,2018-08-19,XGBoost,85.8
+housewares,2018-08-26,XGBoost,85.8
+sports_leisure,2017-12-03,Actual,179.0
+sports_leisure,2017-12-10,Actual,159.0
+sports_leisure,2017-12-17,Actual,128.0
+sports_leisure,2017-12-24,Actual,83.0
+sports_leisure,2017-12-31,Actual,51.0
+sports_leisure,2018-01-07,Actual,98.0
+sports_leisure,2018-01-14,Actual,162.0
+sports_leisure,2018-01-21,Actual,147.0
+sports_leisure,2018-01-28,Actual,133.0
+sports_leisure,2018-02-04,Actual,174.0
+sports_leisure,2018-02-11,Actual,161.0
+sports_leisure,2018-02-18,Actual,145.0
+sports_leisure,2018-02-25,Actual,166.0
+sports_leisure,2018-03-04,Actual,184.0
+sports_leisure,2018-03-11,Actual,182.0
+sports_leisure,2018-03-18,Actual,173.0
+sports_leisure,2018-03-25,Actual,157.0
+sports_leisure,2018-04-01,Actual,149.0
+sports_leisure,2018-04-08,Actual,158.0
+sports_leisure,2018-04-15,Actual,143.0
+sports_leisure,2018-04-22,Actual,114.0
+sports_leisure,2018-04-29,Actual,129.0
+sports_leisure,2018-05-06,Actual,130.0
+sports_leisure,2018-05-13,Actual,146.0
+sports_leisure,2018-05-20,Actual,132.0
+sports_leisure,2018-05-27,Actual,56.0
+sports_leisure,2018-06-03,Actual,83.0
+sports_leisure,2018-06-10,Actual,77.0
+sports_leisure,2018-06-17,Actual,109.0
+sports_leisure,2018-06-24,Actual,107.0
+sports_leisure,2018-07-01,Actual,99.0
+sports_leisure,2018-07-08,Actual,113.0
+sports_leisure,2018-07-15,Actual,59.0
+sports_leisure,2018-07-22,Actual,104.0
+sports_leisure,2018-07-29,Actual,130.0
+sports_leisure,2018-08-05,Actual,146.0
+sports_leisure,2018-08-12,Actual,126.0
+sports_leisure,2018-08-19,Actual,149.0
+sports_leisure,2018-08-26,Actual,79.0
+sports_leisure,2018-06-03,Ensemble (mean of models),91.1
+sports_leisure,2018-06-10,Ensemble (mean of models),101.8
+sports_leisure,2018-06-17,Ensemble (mean of models),102.8
+sports_leisure,2018-06-24,Ensemble (mean of models),106.3
+sports_leisure,2018-07-01,Ensemble (mean of models),107.7
+sports_leisure,2018-07-08,Ensemble (mean of models),108.7
+sports_leisure,2018-07-15,Ensemble (mean of models),109.4
+sports_leisure,2018-07-22,Ensemble (mean of models),109.9
+sports_leisure,2018-07-29,Ensemble (mean of models),110.4
+sports_leisure,2018-08-05,Ensemble (mean of models),110.7
+sports_leisure,2018-08-12,Ensemble (mean of models),111.1
+sports_leisure,2018-08-19,Ensemble (mean of models),111.4
+sports_leisure,2018-08-26,Ensemble (mean of models),111.8
+sports_leisure,2018-06-03,Random Forest,97.3
+sports_leisure,2018-06-10,Random Forest,131.7
+sports_leisure,2018-06-17,Random Forest,114.0
+sports_leisure,2018-06-24,Random Forest,118.9
+sports_leisure,2018-07-01,Random Forest,118.4
+sports_leisure,2018-07-08,Random Forest,118.4
+sports_leisure,2018-07-15,Random Forest,118.4
+sports_leisure,2018-07-22,Random Forest,118.4
+sports_leisure,2018-07-29,Random Forest,118.4
+sports_leisure,2018-08-05,Random Forest,118.4
+sports_leisure,2018-08-12,Random Forest,118.4
+sports_leisure,2018-08-19,Random Forest,118.4
+sports_leisure,2018-08-26,Random Forest,118.4
+sports_leisure,2018-06-03,Naive (mean of last 4 weeks),116.0
+sports_leisure,2018-06-10,Naive (mean of last 4 weeks),116.0
+sports_leisure,2018-06-17,Naive (mean of last 4 weeks),116.0
+sports_leisure,2018-06-24,Naive (mean of last 4 weeks),116.0
+sports_leisure,2018-07-01,Naive (mean of last 4 weeks),116.0
+sports_leisure,2018-07-08,Naive (mean of last 4 weeks),116.0
+sports_leisure,2018-07-15,Naive (mean of last 4 weeks),116.0
+sports_leisure,2018-07-22,Naive (mean of last 4 weeks),116.0
+sports_leisure,2018-07-29,Naive (mean of last 4 weeks),116.0
+sports_leisure,2018-08-05,Naive (mean of last 4 weeks),116.0
+sports_leisure,2018-08-12,Naive (mean of last 4 weeks),116.0
+sports_leisure,2018-08-19,Naive (mean of last 4 weeks),116.0
+sports_leisure,2018-08-26,Naive (mean of last 4 weeks),116.0
+sports_leisure,2018-06-03,Ridge regression,102.6
+sports_leisure,2018-06-10,Ridge regression,128.8
+sports_leisure,2018-06-17,Ridge regression,143.8
+sports_leisure,2018-06-24,Ridge regression,152.8
+sports_leisure,2018-07-01,Ridge regression,158.4
+sports_leisure,2018-07-08,Ridge regression,162.2
+sports_leisure,2018-07-15,Ridge regression,165.0
+sports_leisure,2018-07-22,Ridge regression,167.3
+sports_leisure,2018-07-29,Ridge regression,169.3
+sports_leisure,2018-08-05,Ridge regression,171.1
+sports_leisure,2018-08-12,Ridge regression,172.9
+sports_leisure,2018-08-19,Ridge regression,174.6
+sports_leisure,2018-08-26,Ridge regression,176.3
+sports_leisure,2018-06-03,SARIMA,77.5
+sports_leisure,2018-06-10,SARIMA,89.5
+sports_leisure,2018-06-17,SARIMA,96.1
+sports_leisure,2018-06-24,SARIMA,99.8
+sports_leisure,2018-07-01,SARIMA,101.9
+sports_leisure,2018-07-08,SARIMA,103.0
+sports_leisure,2018-07-15,SARIMA,103.6
+sports_leisure,2018-07-22,SARIMA,104.0
+sports_leisure,2018-07-29,SARIMA,104.2
+sports_leisure,2018-08-05,SARIMA,104.3
+sports_leisure,2018-08-12,SARIMA,104.3
+sports_leisure,2018-08-19,SARIMA,104.4
+sports_leisure,2018-08-26,SARIMA,104.4
+sports_leisure,2018-06-03,XGBoost,62.1
+sports_leisure,2018-06-10,XGBoost,42.8
+sports_leisure,2018-06-17,XGBoost,43.9
+sports_leisure,2018-06-24,XGBoost,43.9
+sports_leisure,2018-07-01,XGBoost,43.9
+sports_leisure,2018-07-08,XGBoost,43.9
+sports_leisure,2018-07-15,XGBoost,43.9
+sports_leisure,2018-07-22,XGBoost,43.9
+sports_leisure,2018-07-29,XGBoost,43.9
+sports_leisure,2018-08-05,XGBoost,43.9
+sports_leisure,2018-08-12,XGBoost,43.9
+sports_leisure,2018-08-19,XGBoost,43.9
+sports_leisure,2018-08-26,XGBoost,43.9
+telephony,2017-12-03,Actual,96.0
+telephony,2017-12-10,Actual,72.0
+telephony,2017-12-17,Actual,50.0
+telephony,2017-12-24,Actual,52.0
+telephony,2017-12-31,Actual,57.0
+telephony,2018-01-07,Actual,65.0
+telephony,2018-01-14,Actual,82.0
+telephony,2018-01-21,Actual,90.0
+telephony,2018-01-28,Actual,83.0
+telephony,2018-02-04,Actual,92.0
+telephony,2018-02-11,Actual,96.0
+telephony,2018-02-18,Actual,91.0
+telephony,2018-02-25,Actual,98.0
+telephony,2018-03-04,Actual,64.0
+telephony,2018-03-11,Actual,69.0
+telephony,2018-03-18,Actual,75.0
+telephony,2018-03-25,Actual,86.0
+telephony,2018-04-01,Actual,77.0
+telephony,2018-04-08,Actual,50.0
+telephony,2018-04-15,Actual,71.0
+telephony,2018-04-22,Actual,78.0
+telephony,2018-04-29,Actual,60.0
+telephony,2018-05-06,Actual,54.0
+telephony,2018-05-13,Actual,79.0
+telephony,2018-05-20,Actual,61.0
+telephony,2018-05-27,Actual,39.0
+telephony,2018-06-03,Actual,41.0
+telephony,2018-06-10,Actual,45.0
+telephony,2018-06-17,Actual,61.0
+telephony,2018-06-24,Actual,58.0
+telephony,2018-07-01,Actual,37.0
+telephony,2018-07-08,Actual,35.0
+telephony,2018-07-15,Actual,31.0
+telephony,2018-07-22,Actual,61.0
+telephony,2018-07-29,Actual,61.0
+telephony,2018-08-05,Actual,98.0
+telephony,2018-08-12,Actual,105.0
+telephony,2018-08-19,Actual,62.0
+telephony,2018-08-26,Actual,35.0
+telephony,2018-06-03,Ensemble (mean of models),51.0
+telephony,2018-06-10,Ensemble (mean of models),54.4
+telephony,2018-06-17,Ensemble (mean of models),55.7
+telephony,2018-06-24,Ensemble (mean of models),55.9
+telephony,2018-07-01,Ensemble (mean of models),57.3
+telephony,2018-07-08,Ensemble (mean of models),56.7
+telephony,2018-07-15,Ensemble (mean of models),57.2
+telephony,2018-07-22,Ensemble (mean of models),57.6
+telephony,2018-07-29,Ensemble (mean of models),57.6
+telephony,2018-08-05,Ensemble (mean of models),57.3
+telephony,2018-08-12,Ensemble (mean of models),58.4
+telephony,2018-08-19,Ensemble (mean of models),57.7
+telephony,2018-08-26,Ensemble (mean of models),58.1
+telephony,2018-06-03,Random Forest,58.6
+telephony,2018-06-10,Random Forest,58.3
+telephony,2018-06-17,Random Forest,60.1
+telephony,2018-06-24,Random Forest,58.3
+telephony,2018-07-01,Random Forest,60.1
+telephony,2018-07-08,Random Forest,58.3
+telephony,2018-07-15,Random Forest,60.1
+telephony,2018-07-22,Random Forest,58.3
+telephony,2018-07-29,Random Forest,60.1
+telephony,2018-08-05,Random Forest,58.3
+telephony,2018-08-12,Random Forest,60.1
+telephony,2018-08-19,Random Forest,58.3
+telephony,2018-08-26,Random Forest,60.1
+telephony,2018-06-03,Naive (mean of last 4 weeks),58.2
+telephony,2018-06-10,Naive (mean of last 4 weeks),58.2
+telephony,2018-06-17,Naive (mean of last 4 weeks),58.2
+telephony,2018-06-24,Naive (mean of last 4 weeks),58.2
+telephony,2018-07-01,Naive (mean of last 4 weeks),58.2
+telephony,2018-07-08,Naive (mean of last 4 weeks),58.2
+telephony,2018-07-15,Naive (mean of last 4 weeks),58.2
+telephony,2018-07-22,Naive (mean of last 4 weeks),58.2
+telephony,2018-07-29,Naive (mean of last 4 weeks),58.2
+telephony,2018-08-05,Naive (mean of last 4 weeks),58.2
+telephony,2018-08-12,Naive (mean of last 4 weeks),58.2
+telephony,2018-08-19,Naive (mean of last 4 weeks),58.2
+telephony,2018-08-26,Naive (mean of last 4 weeks),58.2
+telephony,2018-06-03,Ridge regression,60.8
+telephony,2018-06-10,Ridge regression,71.1
+telephony,2018-06-17,Ridge regression,76.2
+telephony,2018-06-24,Ridge regression,78.9
+telephony,2018-07-01,Ridge regression,80.5
+telephony,2018-07-08,Ridge regression,81.7
+telephony,2018-07-15,Ridge regression,82.6
+telephony,2018-07-22,Ridge regression,83.4
+telephony,2018-07-29,Ridge regression,84.1
+telephony,2018-08-05,Ridge regression,84.9
+telephony,2018-08-12,Ridge regression,85.6
+telephony,2018-08-19,Ridge regression,86.3
+telephony,2018-08-26,Ridge regression,87.1
+telephony,2018-06-03,SARIMA,48.4
+telephony,2018-06-10,SARIMA,52.7
+telephony,2018-06-17,SARIMA,54.8
+telephony,2018-06-24,SARIMA,55.7
+telephony,2018-07-01,SARIMA,56.2
+telephony,2018-07-08,SARIMA,56.4
+telephony,2018-07-15,SARIMA,56.5
+telephony,2018-07-22,SARIMA,56.5
+telephony,2018-07-29,SARIMA,56.5
+telephony,2018-08-05,SARIMA,56.5
+telephony,2018-08-12,SARIMA,56.6
+telephony,2018-08-19,SARIMA,56.6
+telephony,2018-08-26,SARIMA,56.6
+telephony,2018-06-03,XGBoost,28.9
+telephony,2018-06-10,XGBoost,31.5
+telephony,2018-06-17,XGBoost,29.1
+telephony,2018-06-24,XGBoost,28.4
+telephony,2018-07-01,XGBoost,31.5
+telephony,2018-07-08,XGBoost,29.1
+telephony,2018-07-15,XGBoost,28.4
+telephony,2018-07-22,XGBoost,31.5
+telephony,2018-07-29,XGBoost,29.1
+telephony,2018-08-05,XGBoost,28.4
+telephony,2018-08-12,XGBoost,31.5
+telephony,2018-08-19,XGBoost,29.1
+telephony,2018-08-26,XGBoost,28.4
+watches_gifts,2017-12-03,Actual,113.0
+watches_gifts,2017-12-10,Actual,79.0
+watches_gifts,2017-12-17,Actual,108.0
+watches_gifts,2017-12-24,Actual,65.0
+watches_gifts,2017-12-31,Actual,49.0
+watches_gifts,2018-01-07,Actual,60.0
+watches_gifts,2018-01-14,Actual,77.0
+watches_gifts,2018-01-21,Actual,78.0
+watches_gifts,2018-01-28,Actual,88.0
+watches_gifts,2018-02-04,Actual,97.0
+watches_gifts,2018-02-11,Actual,70.0
+watches_gifts,2018-02-18,Actual,65.0
+watches_gifts,2018-02-25,Actual,97.0
+watches_gifts,2018-03-04,Actual,97.0
+watches_gifts,2018-03-11,Actual,103.0
+watches_gifts,2018-03-18,Actual,112.0
+watches_gifts,2018-03-25,Actual,93.0
+watches_gifts,2018-04-01,Actual,77.0
+watches_gifts,2018-04-08,Actual,91.0
+watches_gifts,2018-04-15,Actual,74.0
+watches_gifts,2018-04-22,Actual,110.0
+watches_gifts,2018-04-29,Actual,182.0
+watches_gifts,2018-05-06,Actual,206.0
+watches_gifts,2018-05-13,Actual,222.0
+watches_gifts,2018-05-20,Actual,115.0
+watches_gifts,2018-05-27,Actual,61.0
+watches_gifts,2018-06-03,Actual,90.0
+watches_gifts,2018-06-10,Actual,90.0
+watches_gifts,2018-06-17,Actual,135.0
+watches_gifts,2018-06-24,Actual,117.0
+watches_gifts,2018-07-01,Actual,105.0
+watches_gifts,2018-07-08,Actual,85.0
+watches_gifts,2018-07-15,Actual,120.0
+watches_gifts,2018-07-22,Actual,143.0
+watches_gifts,2018-07-29,Actual,113.0
+watches_gifts,2018-08-05,Actual,157.0
+watches_gifts,2018-08-12,Actual,121.0
+watches_gifts,2018-08-19,Actual,112.0
+watches_gifts,2018-08-26,Actual,60.0
+watches_gifts,2018-06-03,Ensemble (mean of models),101.0
+watches_gifts,2018-06-10,Ensemble (mean of models),109.3
+watches_gifts,2018-06-17,Ensemble (mean of models),112.6
+watches_gifts,2018-06-24,Ensemble (mean of models),115.6
+watches_gifts,2018-07-01,Ensemble (mean of models),118.3
+watches_gifts,2018-07-08,Ensemble (mean of models),118.5
+watches_gifts,2018-07-15,Ensemble (mean of models),120.0
+watches_gifts,2018-07-22,Ensemble (mean of models),119.8
+watches_gifts,2018-07-29,Ensemble (mean of models),121.0
+watches_gifts,2018-08-05,Ensemble (mean of models),120.7
+watches_gifts,2018-08-12,Ensemble (mean of models),121.9
+watches_gifts,2018-08-19,Ensemble (mean of models),121.4
+watches_gifts,2018-08-26,Ensemble (mean of models),122.6
+watches_gifts,2018-06-03,Random Forest,113.8
+watches_gifts,2018-06-10,Random Forest,128.0
+watches_gifts,2018-06-17,Random Forest,128.0
+watches_gifts,2018-06-24,Random Forest,128.0
+watches_gifts,2018-07-01,Random Forest,128.0
+watches_gifts,2018-07-08,Random Forest,128.0
+watches_gifts,2018-07-15,Random Forest,128.0
+watches_gifts,2018-07-22,Random Forest,128.0
+watches_gifts,2018-07-29,Random Forest,128.0
+watches_gifts,2018-08-05,Random Forest,128.0
+watches_gifts,2018-08-12,Random Forest,128.0
+watches_gifts,2018-08-19,Random Forest,128.0
+watches_gifts,2018-08-26,Random Forest,128.0
+watches_gifts,2018-06-03,Naive (mean of last 4 weeks),151.0
+watches_gifts,2018-06-10,Naive (mean of last 4 weeks),151.0
+watches_gifts,2018-06-17,Naive (mean of last 4 weeks),151.0
+watches_gifts,2018-06-24,Naive (mean of last 4 weeks),151.0
+watches_gifts,2018-07-01,Naive (mean of last 4 weeks),151.0
+watches_gifts,2018-07-08,Naive (mean of last 4 weeks),151.0
+watches_gifts,2018-07-15,Naive (mean of last 4 weeks),151.0
+watches_gifts,2018-07-22,Naive (mean of last 4 weeks),151.0
+watches_gifts,2018-07-29,Naive (mean of last 4 weeks),151.0
+watches_gifts,2018-08-05,Naive (mean of last 4 weeks),151.0
+watches_gifts,2018-08-12,Naive (mean of last 4 weeks),151.0
+watches_gifts,2018-08-19,Naive (mean of last 4 weeks),151.0
+watches_gifts,2018-08-26,Naive (mean of last 4 weeks),151.0
+watches_gifts,2018-06-03,Ridge regression,90.3
+watches_gifts,2018-06-10,Ridge regression,106.9
+watches_gifts,2018-06-17,Ridge regression,116.5
+watches_gifts,2018-06-24,Ridge regression,122.6
+watches_gifts,2018-07-01,Ridge regression,126.6
+watches_gifts,2018-07-08,Ridge regression,129.5
+watches_gifts,2018-07-15,Ridge regression,131.9
+watches_gifts,2018-07-22,Ridge regression,134.0
+watches_gifts,2018-07-29,Ridge regression,135.9
+watches_gifts,2018-08-05,Ridge regression,137.7
+watches_gifts,2018-08-12,Ridge regression,139.5
+watches_gifts,2018-08-19,Ridge regression,141.2
+watches_gifts,2018-08-26,Ridge regression,142.9
+watches_gifts,2018-06-03,SARIMA,74.5
+watches_gifts,2018-06-10,SARIMA,83.5
+watches_gifts,2018-06-17,SARIMA,89.5
+watches_gifts,2018-06-24,SARIMA,93.5
+watches_gifts,2018-07-01,SARIMA,96.2
+watches_gifts,2018-07-08,SARIMA,97.9
+watches_gifts,2018-07-15,SARIMA,99.1
+watches_gifts,2018-07-22,SARIMA,99.9
+watches_gifts,2018-07-29,SARIMA,100.4
+watches_gifts,2018-08-05,SARIMA,100.8
+watches_gifts,2018-08-12,SARIMA,101.0
+watches_gifts,2018-08-19,SARIMA,101.2
+watches_gifts,2018-08-26,SARIMA,101.3
+watches_gifts,2018-06-03,XGBoost,75.3
+watches_gifts,2018-06-10,XGBoost,77.1
+watches_gifts,2018-06-17,XGBoost,78.0
+watches_gifts,2018-06-24,XGBoost,83.2
+watches_gifts,2018-07-01,XGBoost,89.9
+watches_gifts,2018-07-08,XGBoost,85.9
+watches_gifts,2018-07-15,XGBoost,89.9
+watches_gifts,2018-07-22,XGBoost,85.9
+watches_gifts,2018-07-29,XGBoost,89.9
+watches_gifts,2018-08-05,XGBoost,85.9
+watches_gifts,2018-08-12,XGBoost,89.9
+watches_gifts,2018-08-19,XGBoost,85.9
+watches_gifts,2018-08-26,XGBoost,89.9
+TOTAL_TOP10,2017-12-03,Actual,1411.0
+TOTAL_TOP10,2017-12-10,Actual,1056.0
+TOTAL_TOP10,2017-12-17,Actual,897.0
+TOTAL_TOP10,2017-12-24,Actual,675.0
+TOTAL_TOP10,2017-12-31,Actual,543.0
+TOTAL_TOP10,2018-01-07,Actual,860.0
+TOTAL_TOP10,2018-01-14,Actual,1173.0
+TOTAL_TOP10,2018-01-21,Actual,1183.0
+TOTAL_TOP10,2018-01-28,Actual,1131.0
+TOTAL_TOP10,2018-02-04,Actual,1202.0
+TOTAL_TOP10,2018-02-11,Actual,1163.0
+TOTAL_TOP10,2018-02-18,Actual,1265.0
+TOTAL_TOP10,2018-02-25,Actual,1336.0
+TOTAL_TOP10,2018-03-04,Actual,1381.0
+TOTAL_TOP10,2018-03-11,Actual,1224.0
+TOTAL_TOP10,2018-03-18,Actual,1130.0
+TOTAL_TOP10,2018-03-25,Actual,1259.0
+TOTAL_TOP10,2018-04-01,Actual,1081.0
+TOTAL_TOP10,2018-04-08,Actual,1110.0
+TOTAL_TOP10,2018-04-15,Actual,1098.0
+TOTAL_TOP10,2018-04-22,Actual,1226.0
+TOTAL_TOP10,2018-04-29,Actual,1209.0
+TOTAL_TOP10,2018-05-06,Actual,1355.0
+TOTAL_TOP10,2018-05-13,Actual,1478.0
+TOTAL_TOP10,2018-05-20,Actual,1345.0
+TOTAL_TOP10,2018-05-27,Actual,701.0
+TOTAL_TOP10,2018-06-03,Actual,786.0
+TOTAL_TOP10,2018-06-10,Actual,1072.0
+TOTAL_TOP10,2018-06-17,Actual,1112.0
+TOTAL_TOP10,2018-06-24,Actual,1105.0
+TOTAL_TOP10,2018-07-01,Actual,1079.0
+TOTAL_TOP10,2018-07-08,Actual,910.0
+TOTAL_TOP10,2018-07-15,Actual,683.0
+TOTAL_TOP10,2018-07-22,Actual,1186.0
+TOTAL_TOP10,2018-07-29,Actual,1184.0
+TOTAL_TOP10,2018-08-05,Actual,1453.0
+TOTAL_TOP10,2018-08-12,Actual,1427.0
+TOTAL_TOP10,2018-08-19,Actual,1352.0
+TOTAL_TOP10,2018-08-26,Actual,727.0
+TOTAL_TOP10,2018-06-03,Ensemble (mean of models),859.3
+TOTAL_TOP10,2018-06-10,Ensemble (mean of models),941.0
+TOTAL_TOP10,2018-06-17,Ensemble (mean of models),944.6
+TOTAL_TOP10,2018-06-24,Ensemble (mean of models),957.6
+TOTAL_TOP10,2018-07-01,Ensemble (mean of models),961.8
+TOTAL_TOP10,2018-07-08,Ensemble (mean of models),965.4
+TOTAL_TOP10,2018-07-15,Ensemble (mean of models),968.7
+TOTAL_TOP10,2018-07-22,Ensemble (mean of models),971.8
+TOTAL_TOP10,2018-07-29,Ensemble (mean of models),974.8
+TOTAL_TOP10,2018-08-05,Ensemble (mean of models),977.8
+TOTAL_TOP10,2018-08-12,Ensemble (mean of models),980.7
+TOTAL_TOP10,2018-08-19,Ensemble (mean of models),983.7
+TOTAL_TOP10,2018-08-26,Ensemble (mean of models),986.7
+TOTAL_TOP10,2018-06-03,Random Forest,868.5
+TOTAL_TOP10,2018-06-10,Random Forest,1140.2
+TOTAL_TOP10,2018-06-17,Random Forest,1165.4
+TOTAL_TOP10,2018-06-24,Random Forest,1170.5
+TOTAL_TOP10,2018-07-01,Random Forest,1168.1
+TOTAL_TOP10,2018-07-08,Random Forest,1168.1
+TOTAL_TOP10,2018-07-15,Random Forest,1168.1
+TOTAL_TOP10,2018-07-22,Random Forest,1168.1
+TOTAL_TOP10,2018-07-29,Random Forest,1168.1
+TOTAL_TOP10,2018-08-05,Random Forest,1168.1
+TOTAL_TOP10,2018-08-12,Random Forest,1168.1
+TOTAL_TOP10,2018-08-19,Random Forest,1168.1
+TOTAL_TOP10,2018-08-26,Random Forest,1168.1
+TOTAL_TOP10,2018-06-03,Naive (mean of last 4 weeks),1219.8
+TOTAL_TOP10,2018-06-10,Naive (mean of last 4 weeks),1219.8
+TOTAL_TOP10,2018-06-17,Naive (mean of last 4 weeks),1219.8
+TOTAL_TOP10,2018-06-24,Naive (mean of last 4 weeks),1219.8
+TOTAL_TOP10,2018-07-01,Naive (mean of last 4 weeks),1219.8
+TOTAL_TOP10,2018-07-08,Naive (mean of last 4 weeks),1219.8
+TOTAL_TOP10,2018-07-15,Naive (mean of last 4 weeks),1219.8
+TOTAL_TOP10,2018-07-22,Naive (mean of last 4 weeks),1219.8
+TOTAL_TOP10,2018-07-29,Naive (mean of last 4 weeks),1219.8
+TOTAL_TOP10,2018-08-05,Naive (mean of last 4 weeks),1219.8
+TOTAL_TOP10,2018-08-12,Naive (mean of last 4 weeks),1219.8
+TOTAL_TOP10,2018-08-19,Naive (mean of last 4 weeks),1219.8
+TOTAL_TOP10,2018-08-26,Naive (mean of last 4 weeks),1219.8
+TOTAL_TOP10,2018-06-03,Ridge regression,1081.0
+TOTAL_TOP10,2018-06-10,Ridge regression,1239.2
+TOTAL_TOP10,2018-06-17,Ridge regression,1310.3
+TOTAL_TOP10,2018-06-24,Ridge regression,1347.3
+TOTAL_TOP10,2018-07-01,Ridge regression,1370.8
+TOTAL_TOP10,2018-07-08,Ridge regression,1389.1
+TOTAL_TOP10,2018-07-15,Ridge regression,1405.3
+TOTAL_TOP10,2018-07-22,Ridge regression,1420.6
+TOTAL_TOP10,2018-07-29,Ridge regression,1435.7
+TOTAL_TOP10,2018-08-05,Ridge regression,1450.6
+TOTAL_TOP10,2018-08-12,Ridge regression,1465.5
+TOTAL_TOP10,2018-08-19,Ridge regression,1480.4
+TOTAL_TOP10,2018-08-26,Ridge regression,1495.3
+TOTAL_TOP10,2018-06-03,SARIMA,592.3
+TOTAL_TOP10,2018-06-10,SARIMA,615.5
+TOTAL_TOP10,2018-06-17,SARIMA,610.5
+TOTAL_TOP10,2018-06-24,SARIMA,611.6
+TOTAL_TOP10,2018-07-01,SARIMA,611.4
+TOTAL_TOP10,2018-07-08,SARIMA,611.4
+TOTAL_TOP10,2018-07-15,SARIMA,611.4
+TOTAL_TOP10,2018-07-22,SARIMA,611.4
+TOTAL_TOP10,2018-07-29,SARIMA,611.4
+TOTAL_TOP10,2018-08-05,SARIMA,611.4
+TOTAL_TOP10,2018-08-12,SARIMA,611.4
+TOTAL_TOP10,2018-08-19,SARIMA,611.4
+TOTAL_TOP10,2018-08-26,SARIMA,611.4
+TOTAL_TOP10,2018-06-03,XGBoost,534.9
+TOTAL_TOP10,2018-06-10,XGBoost,490.4
+TOTAL_TOP10,2018-06-17,XGBoost,416.9
+TOTAL_TOP10,2018-06-24,XGBoost,438.9
+TOTAL_TOP10,2018-07-01,XGBoost,438.9
+TOTAL_TOP10,2018-07-08,XGBoost,438.9
+TOTAL_TOP10,2018-07-15,XGBoost,438.9
+TOTAL_TOP10,2018-07-22,XGBoost,438.9
+TOTAL_TOP10,2018-07-29,XGBoost,438.9
+TOTAL_TOP10,2018-08-05,XGBoost,438.9
+TOTAL_TOP10,2018-08-12,XGBoost,438.9
+TOTAL_TOP10,2018-08-19,XGBoost,438.9
+TOTAL_TOP10,2018-08-26,XGBoost,438.9

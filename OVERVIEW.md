@@ -328,7 +328,16 @@ In the defense, say it: "we found leakage, we fixed it, here is the real number.
 
 ![How to run](docs/diagrams/5_how_to_run.png)
 
-The full commands are in [README.md](README.md#setup-numbered-steps). Short version, from the project folder:
+**Just want to see the dashboard?** Install Docker, then:
+
+```bash
+git clone https://github.com/hamzaamry/olist-insights-hub.git && cd olist-insights-hub
+docker compose up -d        # wait ~3 minutes the first time, then open http://localhost:8501
+```
+
+That is all: the database and the dashboard start with all the team's results.
+
+**Want to run or change a notebook?** The full commands are in [README.md](README.md#setup-numbered-steps). Short version, from the project folder:
 
 ```bash
 # once per computer

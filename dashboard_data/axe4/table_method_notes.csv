@@ -1,0 +1,6 @@
+note
+A forecasting model is only useful if it beats the naive forecast; read every WAPE next to the naive one.
+The model per series is chosen on a validation period; 'best on test a posteriori' is shown for information and is optimistic.
+Forecasts are evaluated on a single 13-week test period with less than two years of history: no yearly seasonality can be learned.
+The 'similar products' recommendation must beat both popularity and the trivial 'same category' rule to add value.
+Product clusters are weakly separated (low silhouette): they narrow the search for similar products rather than define clear segments.
