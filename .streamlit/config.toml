@@ -1,0 +1,19 @@
+[client]
+toolbarMode = "minimal"            # hides the Deploy button
+
+[theme]
+base = "light"
+primaryColor = "#257de0"
+backgroundColor = "#f5f7fa"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#1b2430"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+baseRadius = "0.75rem"
+borderColor = "#e3e7ee"
+showWidgetBorder = true
+
+[theme.sidebar]
+backgroundColor = "#0f1b2d"
+secondaryBackgroundColor = "#1a2a42"
+textColor = "#dbe3ef"
+borderColor = "#24364f"

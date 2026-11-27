@@ -1,0 +1,10 @@
+.env
+.venv/
+.venv-*/
+.history/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+datasource/
+dashboard_data/
+results/

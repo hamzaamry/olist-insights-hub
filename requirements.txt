@@ -1,0 +1,22 @@
+# Direct dependencies only (the old full freeze is in requirements.freeze.old.txt).
+# Notebooks
+pandas>=2.2
+numpy>=2.0
+scipy
+scikit-learn>=1.5
+xgboost>=2.0
+statsmodels
+matplotlib
+seaborn
+ipykernel
+nbconvert
+nbclient
+# Dashboard + database
+streamlit>=1.40
+plotly
+SQLAlchemy>=2.0
+pyodbc
+pymssql            # driver with no system install: used through OLIST_DB_URL (Streamlit Cloud, no sudo)
+python-dotenv
+# Optional (axis 4 uses it if installed; falls back otherwise)
+# prophet

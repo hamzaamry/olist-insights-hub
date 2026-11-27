@@ -1,0 +1,53 @@
+# SQL Server for the Olist dashboard (local development).
+#
+#   docker compose up -d        start (first start takes about a minute)
+#   docker compose ps           "healthy" means the server accepts connections
+#   docker compose logs db-init shows whether the database was created
+#   docker compose down         stop, the data is kept
+#   docker compose down -v      stop and delete the data
+#
+# The password is read from the .env file next to this file (OLIST_SQL_PASSWORD).
+# SQL Server requires at least 8 characters with upper case, lower case and digits.
+# Avoid the characters $ " ' and spaces in it: they are misread by .env files.
+
+services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    platform: linux/amd64                 # the image has no ARM build; on Apple Silicon it runs emulated
+    container_name: olist-sqlserver
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_PID: "Developer"              # free edition for development and teaching
+      MSSQL_SA_PASSWORD: "${OLIST_SQL_PASSWORD:?Set OLIST_SQL_PASSWORD in the .env file}"
+    ports:
+      - "${OLIST_SQL_PORT:-1433}:1433"
+    volumes:
+      - olist_sqlserver_data:/var/opt/mssql
+    healthcheck:
+      test: ["CMD-SHELL", "/opt/mssql-tools18/bin/sqlcmd -C -S localhost -U sa -P \"$$MSSQL_SA_PASSWORD\" -Q \"SELECT 1\" -b || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 30s
+    restart: unless-stopped
+
+  # Runs once after the server is ready: creates the database if it does not exist, then exits.
+  db-init:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    platform: linux/amd64
+    depends_on:
+      sqlserver:
+        condition: service_healthy
+    environment:
+      SA_PASSWORD: "${OLIST_SQL_PASSWORD:?Set OLIST_SQL_PASSWORD in the .env file}"
+      DB_NAME: "${OLIST_SQL_DATABASE:-olist_dashboard}"
+    entrypoint: ["/bin/bash", "-c"]
+    command:
+      - >
+        /opt/mssql-tools18/bin/sqlcmd -C -S sqlserver -U sa -P "$$SA_PASSWORD" -b
+        -Q "IF DB_ID('$$DB_NAME') IS NULL CREATE DATABASE [$$DB_NAME];"
+        && echo "Database $$DB_NAME is ready."
+    restart: "no"
+
+volumes:
+  olist_sqlserver_data:
